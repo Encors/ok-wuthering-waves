@@ -1,4 +1,6 @@
+import gettext
 import unittest
+from pathlib import Path
 
 from src.task.GalGameTask import GalGameTask
 
@@ -57,6 +59,14 @@ def _journey_boxes():
 
 
 class TestGalGameTask(unittest.TestCase):
+    def test_journey_error_formats_translated_template_with_original_progress(self):
+        task = _StubGalGameTask([_lobby_boxes()])
+        task.tr = gettext.translation('ok', Path(__file__).resolve().parents[1] / 'i18n', ['ru_RU@interface']).gettext
+        with self.assertRaises(RuntimeError) as raised:
+            task._enter_journey(_lobby_boxes(), allow_resume=True)
+        self.assertEqual(str(raised.exception),
+                         f'Не удалось начать путешествие события. Получение наград: {task._claim_log}')
+
     def test_enter_journey_retries_when_first_click_stays_on_lobby(self):
         # First click's wait_until sees lobby -> retry reads lobby -> second click's wait_until sees journey
         task = _StubGalGameTask([_lobby_boxes(), _lobby_boxes(), _journey_boxes()])

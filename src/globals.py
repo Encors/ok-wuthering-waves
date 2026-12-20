@@ -13,10 +13,30 @@ class Globals:
         self._yolo_model = None
         self.mini_map_arrow = None
         self.logged_in = False
+        self.translator = None
+        if getattr(og.app, 'app', None) is not None:
+            if og.global_config.get_config('OK-WW').get('OK-WW interface language') == 'Русский':
+                from src.gui.localization import RussianTranslator
+                self.translator = RussianTranslator(og.app.app)
+                self.translator.install()
         # DeviceManager shares this browser config and reads it when creating capture.
         if og.config.get('browser'):
             from src.cloud_compat import apply_browser_settings
             apply_browser_settings(og.config['browser'])
+
+    def on_show_main_window(self, window):
+        from PySide6.QtWidgets import QLabel
+
+        if self.translator:
+            self.translator.window_created()
+
+        # ok-script rebuilds AboutTab with the original HTML on every language change.
+        warning = og.config.get('about')
+        if warning:
+            for label in window.about_tab.findChildren(QLabel):
+                if label.text() == warning:
+                    label.setText(og.app.tr(warning))
+                    break
 
     @property
     def yolo_model(self):

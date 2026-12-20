@@ -748,7 +748,7 @@ class BaseWWTask(BaseTask):
     def ensure_main(self, esc=True, time_out=30):
         if getattr(self, '_cloud_back_brake', None):
             self._cloud_back_brake.start_return()
-        self.info_set('current task', f'wait main esc={esc}')
+        self.info_set('current task', self.tr('wait main esc={esc}').format(esc=esc))
         self.login_screen_visible = False
         if not self.logged_in:
             time_out = 600
@@ -763,7 +763,7 @@ class BaseWWTask(BaseTask):
                     raise CannotFindException(self.tr('Timed out on the game login screen.'))
             raise Exception(self.tr('Please start in game world and in team!'))
         self.sleep(0.5)
-        self.info_set('current task', f'in main esc={esc}')
+        self.info_set('current task', self.tr('in main esc={esc}').format(esc=esc))
 
     def is_main(self, esc=True):
         if self.in_team_and_world():

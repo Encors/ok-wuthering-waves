@@ -2,7 +2,7 @@ import os
 import re
 from pathlib import Path
 
-from ok import Box, ConfigOption, Icon
+from ok import Box, ConfigOption, Icon, og
 from ok.util.GlobalConfig import create_basic_options
 from src.game_launcher import get_game_launch_arguments
 from src.task.process_feature import process_feature
@@ -10,6 +10,13 @@ from src.task.redeem_codes import codes_active
 from src.task.task_icons import task_icon
 
 version = "dev"
+
+
+class _CloudClientName(str):
+    # ok-script displays str(nick) but exports repr(nick) in recorded scripts.
+    def __str__(self):
+        source = super().__str__()
+        return og.app.tr(source) if og.app else source
 
 
 def _find_most_recently_run_pc_exe():
@@ -157,6 +164,17 @@ monthly_card_config_option = ConfigOption('Monthly Card Config', {
     'Monthly Card Time': 'Your computer\'s local time when the monthly card will popup, hour in (1-24)'
 })
 
+interface_config_option = ConfigOption('OK-WW', {
+    'OK-WW interface language': 'Follow ok-script',
+}, config_type={
+    'OK-WW interface language': {
+        'type': 'drop_down',
+        'options': ['Follow ok-script', 'Русский'],
+    },
+}, config_description={
+    'OK-WW interface language': 'Restart OK-WW to apply. This setting only changes the interface language.',
+})
+
 cloud_config_option = ConfigOption('Cloud Game', {
     'Enable Cloud Game': True,
     'Compat Mode': False,
@@ -194,7 +212,8 @@ config = {
     'config_folder': 'configs',
     'blur_area': blur_area,
     'gui_icon': 'icons/icon.png',
-    'global_configs': [basic_config_option, key_config_option, char_config_option, monthly_card_config_option, cloud_config_option],
+    'global_configs': [basic_config_option, key_config_option, char_config_option, monthly_card_config_option,
+                       cloud_config_option, interface_config_option],
     'ocr': {
         'lib': 'onnxocr',
         'auto_simplify': True,
@@ -256,7 +275,7 @@ config = {
         # Keep SDR video in the compositor; direct video overlays clip WGC colors on HDR displays.
         'args': ['--webrtc-ip-handling-policy=default', '--force-color-profile=srgb',
                  '--disable-direct-composition'],
-        'nick': '云游戏(需要Win11并安装Chrome或Edge)',
+        'nick': _CloudClientName('云游戏(需要Win11并安装Chrome或Edge)'),
     },
     'window_size': {
         'width': 1200,

@@ -90,9 +90,9 @@ class AccountTaskCard(Card):
         self.expanded = False
         self.header = QWidget(self)
         self.header_layout = QHBoxLayout(self.header)
-        self.title_label = QLabel('新账号')
+        self.title_label = QLabel(og.app.tr('新账号'))
         self.title_label.setProperty('role', 'strong')
-        self.description_label = QLabel('无')
+        self.description_label = QLabel(og.app.tr('无'))
         self.description_label.setProperty('role', 'secondary')
         labels = QVBoxLayout()
         labels.addWidget(self.title_label)
@@ -116,24 +116,24 @@ class AccountTaskCard(Card):
         self.resize_timer = QTimer(self)
         self.resize_timer.setSingleShot(True)
         self.resize_timer.timeout.connect(self.resize_content)
-        self.result_label = QLabel('未运行')
+        self.result_label = QLabel(og.app.tr('未运行'))
         self.header_layout.insertWidget(1, self.result_label)
         self.enabled_switch = Switch(parent=self)
-        self.enabled_switch.setToolTip('启用 / 停用')
+        self.enabled_switch.setToolTip(og.app.tr('启用 / 停用'))
         self.enabled_switch.setChecked(account.get('enabled', True))
         self.header_layout.insertWidget(2, self.enabled_switch)
 
         self.account_edit = QLineEdit()
-        self.account_edit.setPlaceholderText('去掉所有 *，例如 1231234 或 Ab12@outlook.com')
+        self.account_edit.setPlaceholderText(og.app.tr('去掉所有 *，例如 1231234 或 Ab12@outlook.com'))
         self.account_edit.setMinimumWidth(280)
         self.account_edit.setText(account.get('account_key', ''))
-        row = SettingRow('账号标识', control_width=320)
+        row = SettingRow(og.app.tr('账号标识'), control_width=320)
         row.set_control(self.account_edit)
         self.viewLayout.addWidget(row)
 
         self.task_combo = ComboBox()
         self.task_combo.setMinimumWidth(280)
-        self.task_combo.addItem('无', userData=None)
+        self.task_combo.addItem(og.app.tr('无'), userData=None)
         selected_index = 0
         for task in tasks:
             reference = task_reference(task)
@@ -141,10 +141,11 @@ class AccountTaskCard(Card):
             if reference == self.reference:
                 selected_index = self.task_combo.count() - 1
         if self.reference is not None and selected_index == 0:
-            self.task_combo.setPlaceholderText(f"任务不可用：{self.reference['class']}，请重新选择")
+            self.task_combo.setPlaceholderText(
+                og.app.tr('任务不可用：{task_class}，请重新选择').format(task_class=self.reference['class']))
             selected_index = -1
         self.task_combo.setCurrentIndex(selected_index)
-        row = SettingRow('执行任务', '选择一次性任务；“无”仅测试切号。', control_width=320)
+        row = SettingRow(og.app.tr('执行任务'), og.app.tr('选择一次性任务；“无”仅测试切号。'), control_width=320)
         row.set_control(self.task_combo)
         self.viewLayout.addWidget(row)
 
@@ -152,7 +153,7 @@ class AccountTaskCard(Card):
         self.config_layout = QVBoxLayout(self.config_container)
         self.config_layout.setContentsMargins(0, 0, 0, 0)
         self.viewLayout.addWidget(self.config_container)
-        self.delete_button = Button('删除账号', icon="trash")
+        self.delete_button = Button(og.app.tr('删除账号'), icon="trash")
         self.delete_button.clicked.connect(lambda: remove(self))
         footer = QHBoxLayout()
         footer.addStretch(1)
@@ -198,19 +199,23 @@ class AccountTaskCard(Card):
 
     def update_result(self, result):
         if not result:
-            self.result_label.setText('未运行')
-            self.result_label.setToolTip('该账号尚无运行记录')
+            self.result_label.setText(og.app.tr('未运行'))
+            self.result_label.setToolTip(og.app.tr('该账号尚无运行记录'))
             return
         status = result.get('status')
         stamp = result.get('finished_at', '')
         try:
             stamp = datetime.fromisoformat(stamp).astimezone().strftime('%Y-%m-%d %H:%M:%S')
         except (TypeError, ValueError):
-            stamp = '时间未知'
+            stamp = og.app.tr('时间未知')
         symbol = '✓' if status == 'success' else '✗'
         label = {'success': '成功', 'failed': '失败', 'cancelled': '已停止'}.get(status, '未知')
+        message = result.get('message', '')
+        if status == 'cancelled' and message == '任务已停止':
+            message = og.app.tr('任务已停止')
         self.result_label.setText(f'{symbol} {stamp}')
-        self.result_label.setToolTip(f'上次运行：{label}\n结束时间：{stamp}\n{result.get("message", "")}')
+        self.result_label.setToolTip(og.app.tr('上次运行：{label}\n结束时间：{stamp}\n{message}').format(
+            label=og.app.tr(label), stamp=stamp, message=message))
 
     def task_changed(self, index):
         # Retain unsaved edits when switching away and back within this card.
@@ -225,8 +230,8 @@ class AccountTaskCard(Card):
         return (self.reference['module'], self.reference['class']) if self.reference else None
 
     def update_header(self, *_):
-        self.title_label.setText(display_account(self.account_edit.text()) or '新账号')
-        self.description_label.setText(self.task_combo.currentText() or '任务不可用，请重新选择')
+        self.title_label.setText(display_account(self.account_edit.text()) or og.app.tr('新账号'))
+        self.description_label.setText(self.task_combo.currentText() or og.app.tr('任务不可用，请重新选择'))
 
     def snapshot(self):
         return {'account_key': self.account_edit.text(), 'task': deepcopy(self.reference),
@@ -247,29 +252,31 @@ class MultiAccountConfigTab(CustomTab):
         self.results_signature = None
         self.run_results = {}
         header = QHBoxLayout()
-        title = QLabel('多账号配置')
-        title.setProperty('role', 'subtitle')
-        header.addWidget(title)
+        if execution_owner is None:
+            title = QLabel(self.tr(self.name))
+            title.setProperty('role', 'subtitle')
+            header.addWidget(title)
         header.addStretch(1)
-        self.start_button = Button('开始执行', icon="play", variant="primary")
-        self.stop_button = Button('停止执行', icon="x")
+        self.start_button = Button(self.tr('开始执行'), icon="play", variant="primary")
+        self.stop_button = Button(self.tr('停止执行'), icon="x")
         self.start_button.clicked.connect(self.start_clicked)
         self.stop_button.clicked.connect(self.stop_clicked)
         header.addWidget(self.start_button)
         header.addWidget(self.stop_button)
         self.addLayout(header)
-        self.add_widget(QLabel('按卡片顺序执行。配置独立保存，任务失败时停止后续账号。'))
-        self.account_hint = QLabel(
+        instructions = QLabel(self.tr('按卡片顺序执行。配置独立保存，任务失败时停止后续账号。'))
+        instructions.setWordWrap(True)
+        self.add_widget(instructions)
+        self.account_hint = QLabel(self.tr(
             '账号统一删除所有 * 后完整匹配，保留大小写。'
-            '例如 Ab****12@outlook.com 填 Ab12@outlook.com；159****1234 填 1591234。'
-        )
+            '例如 Ab****12@outlook.com 填 Ab12@outlook.com；159****1234 填 1591234。'))
         self.account_hint.setWordWrap(True)
         self.add_widget(self.account_hint)
         self.status_table = AccountStatusTable()
         self.status_table.setColumnCount(2)
         self.status_table.setHorizontalHeaderLabels([self.tr('Info'), self.tr('Value')])
         self.status_table.setEditTriggers(QTableWidget.NoEditTriggers)
-        self.status_card = self.add_card('运行状态 / 日志', self.status_table)
+        self.status_card = self.add_card(self.tr('运行状态 / 日志'), self.status_table)
         self.close_info_button = Button(icon="x", variant="subtle", parent=self.status_card)
         self.close_info_button.setFixedSize(28, 28)
         self.close_info_button.setToolTip(self.tr('Close'))
@@ -285,8 +292,8 @@ class MultiAccountConfigTab(CustomTab):
         self.accounts_layout.setSpacing(6)
         self.add_widget(self.accounts_widget)
         footer = QHBoxLayout()
-        self.add_button = Button('新增账号', icon="plus")
-        self.save_button = Button('保存配置', icon="check", variant="primary")
+        self.add_button = Button(self.tr('新增账号'), icon="plus")
+        self.save_button = Button(self.tr('保存配置'), icon="check", variant="primary")
         self.add_button.clicked.connect(lambda: self.add_account())
         self.save_button.clicked.connect(lambda: self.save_accounts())
         footer.addWidget(self.add_button)
@@ -364,7 +371,7 @@ class MultiAccountConfigTab(CustomTab):
         if not self.runner or self.runner.enabled:
             return
         if not any(card.enabled_switch.isChecked() for card in self.cards):
-            self.show_error('请先新增并启用至少一个账号。')
+            self.show_error(self.tr('请先新增并启用至少一个账号。'))
             return
         if self.save_accounts(notify=False):
             og.app.start_controller.start(self.runner)
@@ -405,7 +412,9 @@ class MultiAccountConfigTab(CustomTab):
                 self.status_table.setItem(row, 1, QTableWidgetItem())
             self.status_table.item(row, 0).setText(og.app.tr(key))
             # gettext uses the empty msgid for catalog metadata, not an empty label.
-            self.status_table.item(row, 1).setText(og.app.tr(text) if text else '')
+            if text and key not in ('当前账号', '全部配置账号', '已完成'):
+                text = og.app.tr(text)
+            self.status_table.item(row, 1).setText(text)
         self.status_table.schedule_fit()
 
     def close_task_info(self):

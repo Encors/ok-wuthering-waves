@@ -1,3 +1,4 @@
+import gettext
 import os
 import tempfile
 import time
@@ -678,6 +679,37 @@ class TestMultiAccountConfigUI(unittest.TestCase):
         self.app.processEvents()
         self.app_patch.stop()
 
+    def test_localized_account_history_preserves_names_references_and_status_codes(self):
+        og.app.tr = gettext.translation('ok', Path(__file__).resolve().parents[1] / 'i18n', ['ru_RU@interface']).gettext
+        legacy = account('成功', ExampleTask(), {'Count': 2})
+        card = AccountTaskCard(legacy, [], Mock())
+        self.addCleanup(card.deleteLater)
+        self.assertEqual(card.title_label.text(), '成功')
+        self.assertEqual(card.task_combo.itemText(0), 'Нет')
+        self.assertIn('Задача ExampleTask недоступна', card.task_combo.placeholderText())
+        self.assertEqual(card.snapshot(), {**legacy, 'enabled': True})
+        card.update_result(None)
+        self.assertEqual(card.result_label.text(), 'Ещё не запускалась')
+        for status, label in [('success', 'Успешно'), ('failed', 'Ошибка'),
+                              ('cancelled', 'Остановлено'), ('legacy', 'Неизвестно')]:
+            message = '任务已停止' if status == 'cancelled' else '成功 {raw}'
+            result = {'status': status, 'message': message}
+            card.update_result(result)
+            shown = 'Задача остановлена' if status == 'cancelled' else message
+            self.assertEqual(card.result_label.toolTip(),
+                             f'Последний запуск: {label}\nВремя завершения: Время неизвестно\n{shown}')
+            self.assertEqual(result, {'status': status, 'message': message})
+
+    def test_status_table_translates_status_but_preserves_account_named_like_a_message(self):
+        og.app.tr = gettext.translation('ok', Path(__file__).resolve().parents[1] / 'i18n', ['ru_RU@interface']).gettext
+        info = {'当前账号': '成功', '全部配置账号': ['成功'], '已完成': ['成功'], '状态': '已停止'}
+        tab = MultiAccountConfigTab(SimpleNamespace(info=info, name='Test', enabled=False, start_time=time.time()))
+        self.addCleanup(tab.deleteLater)
+        self.assertEqual(tab.start_button.text(), 'Запустить')
+        self.assertEqual([tab.status_table.item(row, 1).text() for row in range(4)],
+                         ['成功', '成功', '成功', 'Остановлено'])
+        self.assertEqual(info['状态'], '已停止')
+
     def test_task_settings_switch_opens_editor_and_saves_existing_plan(self):
         with tempfile.TemporaryDirectory() as folder:
             runner = daily_runner()
@@ -764,6 +796,7 @@ class TestMultiAccountConfigUI(unittest.TestCase):
                     window.resize(width, height)
                     self.app.processEvents()
                     bounds = dialog.panel.geometry()
+                    self.assertEqual(bounds.width(), min(1040, width - 48))
                     self.assertGreaterEqual(bounds.x(), 0)
                     self.assertLess(bounds.right(), window.width())
                     self.assertLess(bounds.bottom(), window.height())

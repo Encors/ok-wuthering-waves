@@ -365,7 +365,7 @@ class GalGameTask(BaseTask):
                 opened = True
                 break
         if not opened:
-            raise RuntimeError(f"无法打开{title}。")
+            raise RuntimeError(self.tr('无法打开{title}。').format(title=title))
 
         for _ in range(8):
             boxes = self._read()
@@ -392,7 +392,7 @@ class GalGameTask(BaseTask):
             # Available tasks sort first, and one button claims all on that page.
             self.click(.954, .067, after_sleep=.7)
             return
-        raise RuntimeError(f"无法确认{title}的领取状态。")
+        raise RuntimeError(self.tr('无法确认{title}的领取状态。').format(title=title))
 
     def _collect_rewards(self, boxes, parent):
         self._reward_counts(boxes)
@@ -413,7 +413,7 @@ class GalGameTask(BaseTask):
                     if self._reward_page(title):
                         self.click(.954, .067, after_sleep=.7)
                 if not boxes:
-                    raise RuntimeError("领取奖励后无法返回活动菜单。")
+                    raise RuntimeError(self.tr("领取奖励后无法返回活动菜单。"))
         if self._claim_log:
             self.info_set("奖励进度", dict(self._claim_log))
         return boxes
@@ -712,7 +712,7 @@ class GalGameTask(BaseTask):
         if fatigue is None:
             fatigue = self._fatigue(self._read())
         if fatigue is None:
-            raise RuntimeError("无法读取日程中的疲劳度预览。")
+            raise RuntimeError(self.tr("无法读取日程中的疲劳度预览。"))
         if fatigue >= 70:
             if self._schedule_activity(.773 + offset, ("居家休息",)):
                 return
@@ -740,7 +740,7 @@ class GalGameTask(BaseTask):
             activities = science
         if self._schedule_activity(.654 + offset, activities):
             return
-        raise RuntimeError("找不到可加入日程的课程。")
+        raise RuntimeError(self.tr("找不到可加入日程的课程。"))
 
     def _play_step(self, boxes, date):
         if self._tutorial(boxes):
@@ -789,7 +789,7 @@ class GalGameTask(BaseTask):
                 self.click(.954, .067, after_sleep=.8)
                 if self.wait_until(lambda: not self._settings(self._read()), time_out=2):
                     return True
-            raise RuntimeError("无法关闭学院手册。")
+            raise RuntimeError(self.tr("无法关闭学院手册。"))
         if self._label(boxes, "角色档案", (0, 0, .2, .12), contains=True):
             self.click(.954, .067, after_sleep=.65)
             return True
@@ -944,12 +944,12 @@ class GalGameTask(BaseTask):
             self.click(start, after_sleep=.8)
             if self.wait_until(lambda: not self._lobby(self._read()), time_out=3.0):
                 return
-        raise RuntimeError(f"无法进入活动旅程，奖励进度 {self._claim_log}")
+        raise RuntimeError(self.tr('无法进入活动旅程，奖励进度 {claim_log}').format(claim_log=self._claim_log))
 
     def run(self):
         self.reset_to_start()
         if not self.verify_start_state():
-            raise RuntimeError("请先打开「第二索拉：未名之梦」活动首页或当前旅程。")
+            raise RuntimeError(self.tr("请先打开「第二索拉：未名之梦」活动首页或当前旅程。"))
 
         last_date = None
         completed_journeys = 0
@@ -977,7 +977,7 @@ class GalGameTask(BaseTask):
                     if entered:
                         finished = self._story_ending or (not resume and last_date and last_date >= (12, 1))
                         if not finished or completed_journeys >= 2:
-                            raise RuntimeError(f"旅程已返回活动首页，奖励进度 {self._claim_log}")
+                            raise RuntimeError(self.tr('旅程已返回活动首页，奖励进度 {claim_log}').format(claim_log=self._claim_log))
                         completed_journeys += 1
                         self._story_ending = False
                         self._friend_levels.clear()
@@ -1003,17 +1003,17 @@ class GalGameTask(BaseTask):
                     limit = 35 if self._lottery_screen(boxes) else 7
                     stuck = bool(signature) and recent.count(signature) >= limit
                 if stuck:
-                    raise RuntimeError(f"活动界面重复出现：{'，'.join(signature[:12])}")
+                    raise RuntimeError(self.tr('活动界面重复出现：{signature}').format(signature='，'.join(signature[:12])))
                 if self._play_step(boxes, date):
                     if self._all_rewards_earned():
                         return dict(self._claim_log)
                     recent.append(signature)
                     idle_since = monotonic()
                 elif monotonic() - idle_since > (125 if transition else 25):
-                    raise RuntimeError(f"无法识别下一步：{'，'.join(signature[:16])}")
+                    raise RuntimeError(self.tr('无法识别下一步：{signature}').format(signature='，'.join(signature[:16])))
                 else:
                     self.sleep(.35)
-            raise RuntimeError("超过学期操作次数上限。")
+            raise RuntimeError(self.tr("超过学期操作次数上限。"))
         except RuntimeError:
             self.screenshot("galgame_stopped")
             raise

@@ -27,6 +27,7 @@ class FakeTask:
         pass
 
     _close_reward = RahaiBlocksTask._close_reward
+    tr = staticmethod(str)
 
 
 class TestRahaiCloseReward(unittest.TestCase):
