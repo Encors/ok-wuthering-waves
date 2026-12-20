@@ -1,0 +1,3565 @@
+# Русский каталог интерфейса OK-WW. Основной источник — zh_CN.
+msgid ""
+msgstr ""
+"Project-Id-Version: ok-wuthering-waves\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Fleurdelys"
+msgstr "Флёрделис"
+
+#: src/combat/CombatCheck.py:253
+msgid "no levitator tool in the tab wheel!"
+msgstr "Добавьте левитатор в круговое меню Tab."
+
+msgid "Check hotkey error! Please check if hotkey settings are correct!"
+msgstr "Клавиши в игре и приложении не совпадают. Проверьте назначения."
+
+msgid "Can not switch to levitator please ensure you have equipped echos!"
+msgstr ""
+"Не удалось выбрать левитатор. Экипируйте основное эхо и выберите левитатор в меню инструментов."
+
+msgid "(1-6) Important, Choose which level to farm, lower levels might not produce a echo"
+msgstr ""
+"Выберите сложность, на которой при вашем уровне мира выпадают эхо. В списке шесть уровней, сверху "
+"вниз."
+
+msgid "Boss1"
+msgstr "Первый босс"
+
+msgid "Boss2"
+msgstr "Второй босс"
+
+msgid "Boss3"
+msgstr "Третий босс"
+
+msgid "Click Start in Game World"
+msgstr "Войдите в открытый мир и нажмите «Начать»."
+
+#: config.py:132 src/task/BaseCombatTask.py:1121 src/task/BaseCombatTask.py:1127
+#: src/task/BaseCombatTask.py:997
+msgid "Echo Key"
+msgstr "Клавиша умения эхо (по умолчанию q)"
+
+#: src/char/Rover.py:99 src/task/BaseCombatTask.py:1180
+msgid "Chars"
+msgstr "Персонажи отряда"
+
+msgid "Entrance Direction"
+msgstr "Направление ко входу"
+
+msgid "Farm Echo in Dungeon"
+msgstr "Сбор эхо с боссов в подземельях"
+
+msgid "Farm World Boss(May need to drop waypoint on Boss)"
+msgstr "Сбор эхо стоимостью 4 с боссов открытого мира. Для некоторых нужен маяк рядом с боссом."
+
+#: config.py:131 src/task/BaseWWTask.py:54
+msgid "Game Hotkey"
+msgstr "Игровые клавиши"
+
+#: config.py:141
+msgid "In Game Hotkey for Skills"
+msgstr "Умение эхо, навык резонанса и высвобождение резонанса"
+
+msgid "Level"
+msgstr "Уровень"
+
+#: config.py:133 src/task/BaseCombatTask.py:1122 src/task/BaseCombatTask.py:1125
+#: src/task/BaseCombatTask.py:989
+msgid "Liberation Key"
+msgstr "Клавиша высвобождения резонанса (по умолчанию r)"
+
+#: src/combat/CombatCheck.py:200 src/task/AutoCombatTask.py:24 src/task/AutoCombatTask.py:25
+#: src/task/AutoCombatTask.py:30 src/task/AutoCombatTask.py:31
+msgid "Auto Target"
+msgstr "Автовыбор цели"
+
+#: src/task/AutoCombatTask.py:30 src/task/AutoCombatTask.py:31
+msgid "Turn off to enable auto combat only when manually target enemy using middle click"
+msgstr "Если отключено, автобой начнётся только после выбора противника средней кнопкой мыши."
+
+#: src/task/FarmEchoTask.py:165 src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:35
+msgid "Repeat Farm Count"
+msgstr "Число повторов"
+
+#: config.py:134 src/task/BaseCombatTask.py:1005
+msgid "Resonance Key"
+msgstr "Клавиша навыка резонанса (по умолчанию e)"
+
+msgid "Auto Combat"
+msgstr "Автобой"
+
+msgid "Backward"
+msgstr "Назад"
+
+msgid "Bell-Borne Geochelone"
+msgstr "Черепаха-колоколоносец"
+
+#: src/task/BaseCombatTask.py:296
+msgid "Crownless"
+msgstr "Безвенечный"
+
+msgid "Jue"
+msgstr "Цзюэ"
+
+msgid "Hecate"
+msgstr "Геката"
+
+#: src/task/FarmEchoTask.py:441 src/task/FarmEchoTask.py:68
+msgid "Sentry Construct"
+msgstr "Страж-конструкт"
+
+msgid "Dragon of Dirge"
+msgstr "Дракон скорби"
+
+msgid "Nightmare: Feilian Beringal"
+msgstr "Кошмар: Фэйлянь Берингал"
+
+msgid "Nightmare: Impermanence Heron"
+msgstr "Кошмар: Цапля непостоянства"
+
+msgid "Nightmare: Thundering Mephis"
+msgstr "Кошмар: Громовой Мефис"
+
+msgid "Nightmare: Tempest Mephis"
+msgstr "Кошмар: Штормовой Мефис"
+
+msgid "Nightmare: Inferno Rider"
+msgstr "Кошмар: Адский всадник"
+
+msgid "Nightmare: Crownless"
+msgstr "Кошмар: Безвенечный"
+
+msgid "Nightmare: Mourning Aix"
+msgstr "Кошмар: Скорбный Аикс"
+
+msgid "Nightmare: Lampylumen Myriad"
+msgstr "Кошмар: Светящийся рой"
+
+#: src/task/AutoCombatTask.py:22
+msgid "Enable auto combat in Abyss, Game World etc"
+msgstr "Включить автобой в открытом мире, Бездне и зонах безмолвия."
+
+msgid "Feilian Beringal"
+msgstr "Фэйлянь Берингал"
+
+msgid "Forward"
+msgstr "Вперёд"
+
+msgid "Impermanence Heron"
+msgstr "Цапля непостоянства"
+
+msgid "Inferno Rider"
+msgstr "Адский всадник"
+
+msgid "Lampylumen Myriad"
+msgstr "Светящийся рой"
+
+msgid "Mech Abomination"
+msgstr "Механическое чудовище"
+
+msgid "Mourning Aix"
+msgstr "Скорбный Аикс"
+
+msgid "N/A"
+msgstr "Пропустить"
+
+msgid "Skip Dialog during Quests"
+msgstr "Пропускать диалоги в заданиях"
+
+msgid "Tempest Mephis"
+msgstr "Штормовой Мефис"
+
+msgid "Thundering Mephis"
+msgstr "Громовой Мефис"
+
+#: src/task/BaseCombatTask.py:628
+msgid "Combat Count"
+msgstr "Количество боёв"
+
+#: src/task/BaseWWTask.py:683 src/task/BaseWWTask.py:685 src/task/FarmEchoTask.py:133
+msgid "Echo Count"
+msgstr "Собрано эхо"
+
+msgid "Log"
+msgstr "Журнал"
+
+msgid "Auto Pick"
+msgstr "Автоподбор"
+
+#: src/task/AutoPickTask.py:18
+msgid "Auto Pick Flowers in Game World"
+msgstr "Подбирать предметы в открытом мире"
+
+msgid "Pick Echo Config"
+msgstr "Подбор эхо"
+
+msgid "Turn on if your CPU is Powerful for more accuracy"
+msgstr ""
+"Повышает точность подбора на мощных процессорах. Отключите, если персонаж проходит мимо эхо."
+
+msgid "Use OCR"
+msgstr "Распознавать текст (китайский и английский клиенты)"
+
+#: config.py:153 config.py:156 src/task/BaseWWTask.py:112
+msgid "Check Monthly Card"
+msgstr "Проверять месячную подписку"
+
+#: config.py:156
+msgid "Check for monthly card to avoid interruption of tasks"
+msgstr "Учитывать окно месячной подписки, чтобы оно не прерывало задачу."
+
+#: config.py:152 src/task/BaseWWTask.py:52
+msgid "Monthly Card Config"
+msgstr "Месячная подписка"
+
+#: config.py:154 config.py:157 src/task/BaseWWTask.py:114
+msgid "Monthly Card Time"
+msgstr "Час получения награды"
+
+#: config.py:157
+msgid "Your computer's local time when the monthly card will popup, hour in (1-24)"
+msgstr "Час появления окна подписки по местному времени компьютера (1–24)."
+
+#: src/task/DiagnosisTask.py:21
+msgid "must be in game world and in teams, please check you game resolution is 16:9"
+msgstr ""
+"Войдите в открытый мир с отрядом. Проверьте на тестовом снимке, что соотношение сторон игры — "
+"16:9."
+
+#: src/task/DiagnosisTask.py:44 src/task/DiagnosisTask.py:46 src/task/DiagnosisTask.py:48
+msgid "Capture Frame Count"
+msgstr "Захвачено кадров"
+
+#: src/task/DiagnosisTask.py:45
+msgid "Capture Frame Rate"
+msgstr "Частота захвата кадров"
+
+#: src/task/DiagnosisTask.py:34 src/task/DiagnosisTask.py:50
+msgid "Current Character"
+msgstr "Текущий персонаж"
+
+msgid "Diagnosis"
+msgstr "Диагностика"
+
+#: src/task/DiagnosisTask.py:13
+msgid "Diagnosis Problem, Performance Test, Run in Game World"
+msgstr ""
+"Запустите диагностику и проверку скорости захвата в открытом мире. Если состояние навыков "
+"отличается от игрового, см. вопрос 4 в FAQ."
+
+msgid "Echo Available"
+msgstr "Умение эхо готово"
+
+msgid "Echo in CD"
+msgstr "Умение эхо перезаряжается"
+
+#: src/task/DiagnosisTask.py:49
+msgid "Game Resolution"
+msgstr "Разрешение игры"
+
+msgid "Liberation Available"
+msgstr "Высвобождение резонанса готово"
+
+msgid "Liberation in CD"
+msgstr "Высвобождение резонанса перезаряжается"
+
+msgid "Resonance Available"
+msgstr "Навык резонанса готов"
+
+msgid "Resonance in CD"
+msgstr "Навык резонанса перезаряжается"
+
+msgid "False"
+msgstr "Нет"
+
+msgid "True"
+msgstr "Да"
+
+#, python-brace-format
+msgid ""
+"Can't load game hotkey, please equip echos for all characters and use A-Z as hotkeys for skills, "
+"detected key:{}"
+msgstr ""
+"Не удалось проверить игровые клавиши (распознано: {}). Экипируйте эхо всем персонажам и назначьте "
+"навыкам клавиши A–Z. Если назначения верны, отключите проверку клавиш."
+
+#: config.py:135 src/char/BaseChar.py:203 src/task/BaseWWTask.py:306
+msgid "Tool Key"
+msgstr "Клавиша инструмента"
+
+#: src/task/BaseWWTask.py:684
+msgid "Echo per Hour"
+msgstr "Собрано эхо за час"
+
+msgid "Can't auto combat, Please equip echos!"
+msgstr "Автобой недоступен. Экипируйте эхо."
+
+#: config.py:155
+msgid "Turn on to avoid interruption by monthly card when executing tasks"
+msgstr "Учитывать окно подписки во время выполнения задач."
+
+msgid "Turn on to enable auto pick echo"
+msgstr "Автоматически подбирать эхо."
+
+#: src/task/BaseWWTask.py:1126 src/task/BaseWWTask.py:1127
+msgid "can't find gray_book_boss, make sure f2 is the hotkey for book"
+msgstr "Список боссов не найден. Проверьте, открывается ли справочник по F2."
+
+#: src/task/FarmEchoTask.py:209 src/task/FarmEchoTask.py:214 src/task/FarmEchoTask.py:31
+#: src/task/FarmEchoTask.py:37 src/task/FarmEchoTask.py:67
+msgid "Echo Pickup Method"
+msgstr "Способ поиска эхо"
+
+#: src/task/FarmEchoTask.py:214 src/task/FarmEchoTask.py:55
+msgid "Run in Circle"
+msgstr "Бег по кругу"
+
+msgid "Turn Around and Search"
+msgstr "Поиск в четырёх направлениях"
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:37 src/task/FarmEchoTask.py:55
+msgid "Walk"
+msgstr "Шаг назад и вперёд"
+
+#: src/task/FarmEchoTask.py:209 src/task/FarmEchoTask.py:214 src/task/FarmEchoTask.py:55
+msgid "Yolo"
+msgstr "Модель YOLO"
+
+msgid "Death Count"
+msgstr "Количество смертей"
+
+msgid "Game Sound"
+msgstr "Звук игры"
+
+msgid "Mute Game while in Background"
+msgstr "Отключать звук игры в фоне"
+
+#: src/task/AutoPickTask.py:19 src/task/AutoPickTask.py:22 src/task/AutoPickTask.py:77
+#: src/task/AutoPickTask.py:78
+msgid "Pick Up Black List"
+msgstr "Исключения для подбора"
+
+#: src/task/AutoPickTask.py:19 src/task/AutoPickTask.py:21 src/task/AutoPickTask.py:70
+#: src/task/AutoPickTask.py:71
+msgid "Pick Up White List"
+msgstr "Список разрешённых предметов"
+
+msgid "Auto Combat in Illusive Realm"
+msgstr "Автобой в Иллюзорном царстве (для персонажей, использующих подсвеченные навыки)"
+
+msgid "Auto Combat in Multiplayer Mode"
+msgstr "Автобой в совместном режиме"
+
+msgid "Enable auto combat in Multiplayer Mode"
+msgstr ""
+"Включить автобой в совместном режиме. Нужен персонаж, способный использовать навыки по мере их "
+"готовности."
+
+msgid "Illusive Realm"
+msgstr "Иллюзорное царство (полуавтоматический режим)"
+
+#: src/task/FarmEchoTask.py:441 src/task/FarmEchoTask.py:450 src/task/FarmEchoTask.py:468
+#: src/task/FarmEchoTask.py:68
+msgid "Fallacy of No Return"
+msgstr "Заблуждение без возврата"
+
+#: src/task/FarmEchoTask.py:462 src/task/FarmEchoTask.py:68
+msgid "Lorelei"
+msgstr "Лорелей"
+
+msgid "click f2 to open the book"
+msgstr "Нажмите F2, чтобы открыть справочник."
+
+msgid "Check configs to keep, click start in game world, must be in a 16:9 screen ratio"
+msgstr ""
+"Отметьте характеристики, которые нужно оставить. Остальные эхо будут помечены на выброс. Запустите"
+" задачу в открытом мире при соотношении сторон 16:9."
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:34 src/task/FarmEchoTask.py:44
+#: src/task/FarmEchoTask.py:440 src/task/FarmEchoTask.py:45 src/task/FarmEchoTask.py:460
+#: src/task/FarmEchoTask.py:612 src/task/FarmEchoTask.py:70
+msgid "Boss"
+msgstr "Босс"
+
+msgid "Celestial Light"
+msgstr "Небесный свет"
+
+msgid "Discard Echo"
+msgstr "Пометить эхо на выброс"
+
+msgid "Discarded"
+msgstr "Помечено на выброс"
+
+msgid "Freezing Frost"
+msgstr "Ночной иней"
+
+msgid "Keep 1C ATK"
+msgstr "Оставлять эхо 1C: атака"
+
+msgid "Keep 1C DEF"
+msgstr "Оставлять эхо 1C: защита"
+
+msgid "Keep 1C HP"
+msgstr "Оставлять эхо 1C: здоровье"
+
+msgid "Keep 3C ATK"
+msgstr "Оставлять эхо 3C: атака"
+
+msgid "Keep 3C Aero DMG"
+msgstr "Оставлять эхо 3C: урон ветром"
+
+msgid "Keep 3C DEF"
+msgstr "Оставлять эхо 3C: защита"
+
+msgid "Keep 3C Electro DMG"
+msgstr "Оставлять эхо 3C: урон электричеством"
+
+msgid "Keep 3C Energy Regen"
+msgstr "Оставлять эхо 3C: восстановление энергии"
+
+msgid "Keep 3C Fusion DMG"
+msgstr "Оставлять эхо 3C: урон огнём"
+
+msgid "Keep 3C Glacio DMG"
+msgstr "Оставлять эхо 3C: урон льдом"
+
+msgid "Keep 3C HP"
+msgstr "Оставлять эхо 3C: здоровье"
+
+msgid "Keep 3C Havoc DMG"
+msgstr "Оставлять эхо 3C: урон тьмой"
+
+msgid "Keep 3C Spectro DMG"
+msgstr "Оставлять эхо 3C: урон светом"
+
+msgid "Keep 4C ATK"
+msgstr "Оставлять эхо 4C: атака"
+
+msgid "Keep 4C Crit"
+msgstr "Оставлять эхо 4C: шанс критического удара"
+
+msgid "Keep 4C Crit DMG"
+msgstr "Оставлять эхо 4C: критический урон"
+
+msgid "Keep 4C DEF"
+msgstr "Оставлять эхо 4C: защита"
+
+msgid "Keep 4C HP"
+msgstr "Оставлять эхо 4C: здоровье"
+
+msgid "Keep 4C Healing"
+msgstr "Оставлять эхо 4C: бонус лечения"
+
+msgid "Lingering Tunes"
+msgstr "Несмолкающие напевы"
+
+msgid "Molten Rift"
+msgstr "Расплавленный разлом"
+
+msgid "Moonlit Clouds"
+msgstr "Облака в лунном свете"
+
+msgid "Rejuvenating Glow"
+msgstr "Живительное сияние"
+
+msgid "Sierra Gale"
+msgstr "Горный вихрь"
+
+msgid "Sun-sinking Eclipse"
+msgstr "Закатное затмение"
+
+msgid "Void Thunder"
+msgstr "Гром пустоты"
+
+msgid "Frosty Resolve"
+msgstr "Ледяная решимость"
+
+msgid "Eternal Radiance"
+msgstr "Вечное сияние"
+
+msgid "Midnight Veil"
+msgstr "Полуночная вуаль"
+
+msgid "Empyrean Anthem"
+msgstr "Небесный гимн"
+
+msgid "Tidebreaking Courage"
+msgstr "Отвага покорителя волн"
+
+msgid "Prevent Wuthering Waves from moving the mouse"
+msgstr "Запретить игре двигать курсор"
+
+#: src/task/MouseResetTask.py:17
+msgid "Turn on if you mouse jumps around"
+msgstr "Включите, если указатель скачет при запуске игры или перемещается, когда игра в фоне."
+
+msgid "Auto Echo Data Merge"
+msgstr "Автоматический синтез эхо"
+
+msgid "Data Merge Completed!"
+msgstr "Синтез эхо завершён."
+
+msgid ""
+"Auto combat error: Make sure you're equipping echos and turn off effect that changes the game "
+"color, (Game Gammar/Nvidia AMD Game Filter), turn off Motion Blur in game video options"
+msgstr ""
+"Ошибка автобоя. Экипируйте эхо, отключите размытие в движении и восстановите стандартную яркость. "
+"Отключите ночной свет, расширенный цветовой диапазон и фильтры NVIDIA/AMD."
+
+msgid ""
+"Auto combat error: Make sure to turn off effect that changes the game color, (Game Gammar/Nvidia "
+"AMD Game Filter/HDR)"
+msgstr ""
+"Ошибка автобоя. Восстановите стандартную яркость и отключите ночной свет, расширенный цветовой "
+"диапазон, фильтры NVIDIA/AMD и HDR."
+
+msgid "Auto Login"
+msgstr "Автовход в игру"
+
+#: src/task/AutoLoginTask.py:17
+msgid "Auto Login After Game Starts"
+msgstr "Автоматически входить в игру после запуска."
+
+msgid "Auto Start Game"
+msgstr "Автозапуск игры"
+
+msgid "Auto Start Game When App Starts"
+msgstr "Запускать игру вместе с приложением."
+
+msgid "Auto Login Success"
+msgstr "Вход в игру выполнен."
+
+msgid "Must choose at least 2 Boss to Farm"
+msgstr "Выберите хотя бы двух боссов."
+
+msgid "Can not auto combat because team can only have one healer at most"
+msgstr "Автобой недоступен: в отряде может быть только один целитель."
+
+msgid "Daily Task"
+msgstr "Ежедневные задачи"
+
+msgid "Dreamless"
+msgstr "Безгрёзная"
+
+#: src/task/TacetTask.py:15
+msgid "Farms the selected Tacet Suppression, until no stamina. Must be able to teleport (F2)."
+msgstr ""
+"Зачищать выбранную зону безмолвия, пока хватает волновых пластин. Зона должна быть доступна для "
+"телепортации из справочника (F2)."
+
+#: src/task/DailyTask.py:88
+msgid "Login, claim monthly card, farm echo, and claim daily reward"
+msgstr ""
+"Запустить игру, войти в аккаунт, получить награду подписки, собрать эхо и забрать ежедневные и "
+"почтовые награды."
+
+#: src/task/DailyTask.py:101 src/task/DailyTask.py:231 src/task/DailyTask.py:40
+#: src/task/DailyTask.py:41 src/task/DailyTask.py:49 src/task/DailyTask.py:52
+#: src/task/DailyTask.py:61 src/task/DailyTask.py:62 src/task/NightmareNestTask.py:231
+#: src/task/NightmareNestTask.py:48 src/task/NightmareNestTask.py:49
+msgid "Which to Farm"
+msgstr "Что добывать"
+
+#: src/task/DailyTask.py:39 src/task/DailyTask.py:66
+msgid "Tacet Suppression"
+msgstr "Зона безмолвия"
+
+msgid "Task completed"
+msgstr "Задача завершена"
+
+#: src/task/DailyTask.py:40 src/task/DailyTask.py:42 src/task/DailyTask.py:49
+#: src/task/DailyTask.py:50 src/task/DailyTask.py:66 src/task/TacetTask.py:22
+#: src/task/TacetTask.py:28 src/task/TacetTask.py:29 src/task/TacetTask.py:89
+msgid "Which Tacet Suppression to Farm"
+msgstr "Номер зоны безмолвия в списке F2"
+
+#: src/task/BaseWWTask.py:441
+msgid "back_up_stamina"
+msgstr "Запас энергии"
+
+#: src/task/BaseWWTask.py:440 src/task/CultivationTask.py:175 src/task/CultivationTask.py:187
+msgid "current_stamina"
+msgstr "Доступно волновых пластин"
+
+#: src/task/DomainTask.py:108 src/task/TacetTask.py:149
+msgid "used all stamina"
+msgstr "Волновые пластины израсходованы."
+
+#: src/task/DailyTask.py:49 src/task/DailyTask.py:50 src/task/TacetTask.py:28
+#: src/task/TacetTask.py:29
+msgid "The Tacet Suppression number in the F2 list."
+msgstr "Номер зоны безмолвия в справочнике (F2)."
+
+#: src/task/BaseWWTask.py:764
+msgid "Please start in game world and in team!"
+msgstr "Начните в открытом мире с собранным отрядом."
+
+msgid "Can't complete daily task, may need to increase stamina manually!"
+msgstr "Не удалось завершить ежедневные задания. Возможно, нужно вручную пополнить энергию."
+
+msgid "Auto Enhance Echo"
+msgstr "Автоусиление эхо"
+
+msgid "Auto Enhance and Tune Echo after you add EXP Material"
+msgstr "Автоматически усиливать и настраивать эхо после добавления материалов опыта."
+
+msgid "Auto Pick Echo After Combat"
+msgstr "Подбирать эхо после боя"
+
+msgid "Farm Map with Star Path"
+msgstr "Сбор по звёздным меткам"
+
+#: src/task/FarmMapTask.py:152
+msgid ""
+"Farm world map with a marked path of stars (diamond as the starting point), start in the map "
+"screen"
+msgstr ""
+"Откройте карту и отметьте маршрут звёздами, а начало — ромбом. Выберите крюк как инструмент."
+
+#: src/task/FarmMapTask.py:57 src/task/FarmMapTask.py:90
+msgid "Stars"
+msgstr "Звёздные метки"
+
+#: src/task/FarmMapTask.py:38
+msgid "Need be in the map screen and have a diamond as the starting point!"
+msgstr "Откройте карту и обозначьте начало маршрута ромбом."
+
+#: src/task/FarmMapTask.py:50
+msgid "Need be in the map screen and have a path of at least 3 stars!"
+msgstr "Откройте карту и отметьте маршрут хотя бы тремя звёздами."
+
+#: src/task/FarmEchoTask.py:26
+msgid "Click Start after Entering Dungeon or Teleporting to The Boss"
+msgstr "Начните после входа в подземелье или перемещения к боссу."
+
+msgid "Farm 4C Echo in Dungeon/World"
+msgstr "Сбор эхо стоимостью 4"
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:36 src/task/FarmEchoTask.py:44
+#: src/task/FarmEchoTask.py:442 src/task/FarmEchoTask.py:444 src/task/FarmEchoTask.py:446
+#: src/task/FarmEchoTask.py:48
+msgid "Combat Wait Time"
+msgstr "Задержка перед боем (с)"
+
+#: src/task/DailyTask.py:39 src/task/DailyTask.py:68
+msgid "Simulation Challenge"
+msgstr "Симуляционное испытание"
+
+#: src/task/SimulationTask.py:18
+msgid "Farms the selected Simulation Challenge. Must be able to teleport (F2)."
+msgstr ""
+"Для сбора выбранных материалов должен быть доступен телепорт к «Портрету гладиатора» в Ринасците "
+"(F2)."
+
+#: src/task/DailyTask.py:40 src/task/DailyTask.py:44 src/task/DailyTask.py:49
+#: src/task/DailyTask.py:54 src/task/DailyTask.py:61 src/task/DailyTask.py:69
+#: src/task/DailyTask.py:73 src/task/SimulationTask.py:20 src/task/SimulationTask.py:21
+#: src/task/SimulationTask.py:24 src/task/SimulationTask.py:25 src/task/SimulationTask.py:26
+#: src/task/SimulationTask.py:42
+msgid "Material Selection"
+msgstr "Выбор материала"
+
+#: src/task/DailyTask.py:49 src/task/DailyTask.py:54 src/task/SimulationTask.py:25
+#: src/task/SimulationTask.py:26
+msgid "Resonator EXP / Weapon EXP / Shell Credit"
+msgstr "Опыт резонатора / Опыт оружия / Ракушечные кредиты"
+
+#: src/task/DailyTask.py:60 src/task/SimulationTask.py:23 src/task/SimulationTask.py:52
+msgid "Resonator EXP"
+msgstr "Опыт резонатора"
+
+#: src/task/DailyTask.py:60 src/task/SimulationTask.py:23 src/task/SimulationTask.py:54
+msgid "Weapon EXP"
+msgstr "Опыт оружия"
+
+#: src/task/DailyTask.py:40 src/task/DailyTask.py:44 src/task/DailyTask.py:60
+#: src/task/SimulationTask.py:20 src/task/SimulationTask.py:21 src/task/SimulationTask.py:23
+#: src/task/SimulationTask.py:42
+msgid "Shell Credit"
+msgstr "Ракушечные кредиты"
+
+#: src/task/DailyTask.py:39 src/task/DailyTask.py:67
+msgid "Forgery Challenge"
+msgstr "Испытание синтеза"
+
+#: src/task/ForgeryTask.py:18
+msgid "Farms the selected Forgery Challenge. Must be able to teleport (F2)."
+msgstr ""
+"Проходить выбранное испытание синтеза. Должна быть доступна телепортация из справочника (F2)."
+
+#: src/task/DailyTask.py:40 src/task/DailyTask.py:43 src/task/DailyTask.py:49
+#: src/task/DailyTask.py:51 src/task/DailyTask.py:67 src/task/ForgeryTask.py:20
+#: src/task/ForgeryTask.py:21 src/task/ForgeryTask.py:23 src/task/ForgeryTask.py:24
+#: src/task/ForgeryTask.py:43
+msgid "Which Forgery Challenge to Farm"
+msgstr "Номер испытания синтеза"
+
+#: src/task/DailyTask.py:49 src/task/DailyTask.py:51 src/task/ForgeryTask.py:23
+#: src/task/ForgeryTask.py:24
+msgid "The Forgery Challenge number in the F2 list."
+msgstr "Номер испытания синтеза в списке F2."
+
+#: src/task/DomainTask.py:62
+msgid "not enough stamina"
+msgstr "Недостаточно волновых пластин."
+
+#: src/char/BaseChar.py:369
+msgid "Click skill failed, check if the keybinding is correct in ok-ww settings!"
+msgstr "Не удалось применить навык. Проверьте назначение клавиши в OK-WW."
+
+msgid "Change Time to Night"
+msgstr "Переводить игровое время на ночь"
+
+msgid "Yes if Farming Lorelei"
+msgstr "Выберите «Да» для Лорелей."
+
+msgid "Must be able to teleport (F2)"
+msgstr "Должна быть доступна телепортация из справочника (F2)."
+
+msgid "Half-Auto Rougue"
+msgstr "Еженедельный режим с частичным автоуправлением"
+
+msgid "Enable half-auto combat in weekly rougue, language needs Chinese"
+msgstr ""
+"Начните у входа или внутри еженедельного испытания. Нужен китайский язык игры. Если персонаж "
+"застрянет, появится запрос на ручное управление."
+
+msgid "Auto Pick Echo Treasure"
+msgstr "Автоматически получать эхо в награду"
+
+msgid "If set to False, treasure will be claimed if stamina is sufficient"
+msgstr "Если выбрано «Нет», награда будет получена при наличии волновых пластин."
+
+msgid "Half-Auto Rougue Task Finish"
+msgstr "Еженедельное испытание завершено."
+
+msgid "Not in realm and cant find the entrance"
+msgstr "Начните у входа в еженедельное испытание или внутри него."
+
+msgid "Need mankind help"
+msgstr "Пройдите до следующего узла вручную: автоматика не справилась."
+
+#: src/task/BaseWWTask.py:1071 src/task/BaseWWTask.py:751 src/task/BaseWWTask.py:766
+#: src/task/DailyTask.py:272 src/task/DailyTask.py:290 src/task/DailyTask.py:382
+#: src/task/EchoBoxMixin.py:39 src/task/GardenTask.py:46 src/task/RedeemCodeTask.py:68
+msgid "current task"
+msgstr "Текущая задача"
+
+msgid "in main"
+msgstr "На основном экране"
+
+msgid "wait main"
+msgstr "Ожидание основного экрана"
+
+msgid "Stop When Treasure Found"
+msgstr "Остановиться при появлении награды с эхо"
+
+msgid "Don't restart in Realm"
+msgstr "Не перезапускать бой с боссом в подземелье"
+
+msgid "Yes if Farming Nightmare: Hecate"
+msgstr "Выберите «Да» для Кошмара: Гекаты."
+
+msgid "Nightmare Nest Task"
+msgstr "Гнёзда кошмаров"
+
+#: src/task/DailyTask.py:151 src/task/DailyTask.py:22 src/task/NightmareNestTask.py:39
+msgid "Auto Farm all Nightmare Nest"
+msgstr "Зачищать все гнёзда кошмаров"
+
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:45
+msgid "Select boss profile (includes Combat Wait Time)"
+msgstr "Профиль босса (включает задержку перед боем)"
+
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:48
+msgid "Wait time before each combat (seconds), overrides Boss profile if set"
+msgstr "Задержка перед боем в секундах. Значение больше нуля заменяет задержку из профиля босса."
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:34 src/task/FarmEchoTask.py:461
+#: src/task/FarmEchoTask.py:68
+msgid "Other"
+msgstr "Другое"
+
+#: src/task/FarmEchoTask.py:441 src/task/FarmEchoTask.py:68
+msgid "Lioness of Glory"
+msgstr "Львица славы"
+
+#: src/task/FarmEchoTask.py:450 src/task/FarmEchoTask.py:476 src/task/FarmEchoTask.py:69
+msgid "Fenrico"
+msgstr "Фенрико"
+
+#: src/task/FarmEchoTask.py:451 src/task/FarmEchoTask.py:511 src/task/FarmEchoTask.py:613
+#: src/task/FarmEchoTask.py:69
+msgid "Nameless Explorer"
+msgstr "Безымянный исследователь"
+
+#: src/task/FarmEchoTask.py:447 src/task/FarmEchoTask.py:450 src/task/FarmEchoTask.py:490
+msgid "Lady of the Sea"
+msgstr "Владычица моря"
+
+#: src/task/FarmEchoTask.py:452 src/task/FarmEchoTask.py:69
+msgid "Nightmare: Hecate"
+msgstr "Кошмар: Геката"
+
+#: src/task/FarmEchoTask.py:443 src/task/FarmEchoTask.py:68
+msgid "Hyvatia"
+msgstr "Гиватия"
+
+#: config.py:145 config.py:150 src/task/BaseWWTask.py:53
+msgid "Character Config"
+msgstr "Персонажи"
+
+#: config.py:146 src/char/Iuno.py:13
+msgid "Iuno C6"
+msgstr "Юно C6"
+
+msgid "Verina C2"
+msgstr "Верина C2"
+
+#: config.py:148 src/char/Chisa.py:12
+msgid "Chisa DPS"
+msgstr "Тиса как основной боец"
+
+#: config.py:149 src/char/Suoming.py:13
+msgid "Suoming DPS"
+msgstr "Сомин как основной боец"
+
+#: src/task/AutoCombatTask.py:24 src/task/AutoCombatTask.py:26 src/task/AutoCombatTask.py:30
+#: src/task/AutoCombatTask.py:32 src/task/AutoCombatTask.py:77 src/task/FarmEchoTask.py:136
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:38 src/task/FarmEchoTask.py:44
+#: src/task/FarmEchoTask.py:49
+msgid "Use Liberation"
+msgstr "Использовать высвобождение резонанса"
+
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:49
+msgid "Do not use Liberation to Save Time"
+msgstr "Чтобы ускорить бой сильным отрядом, отключите высвобождение резонанса."
+
+#: src/task/AutoCombatTask.py:30 src/task/AutoCombatTask.py:32
+msgid "Do not use Liberation in Open World to Save Time"
+msgstr "В открытом мире можно отключить высвобождение резонанса, чтобы ускорить бой."
+
+msgid "Fast Travel"
+msgstr "Быстрое перемещение"
+
+#: src/task/FastTravelTask.py:16
+msgid "Auto Click Fast Travel in Map"
+msgstr "Автоматически нажимать «Быстрое перемещение» на карте."
+
+#: src/combat/CombatCheck.py:226 src/task/AutoCombatTask.py:24 src/task/AutoCombatTask.py:27
+#: src/task/AutoCombatTask.py:30 src/task/AutoCombatTask.py:33
+msgid "Check Levitator"
+msgstr "Проверять левитатор"
+
+#: src/task/AutoCombatTask.py:30 src/task/AutoCombatTask.py:33
+msgid "Toggle the levitator and verify if the character is floating"
+msgstr ""
+"В автобое в подземелье переключаться на левитатор, чтобы определить, находится ли персонаж в "
+"воздухе."
+
+#: src/combat/CombatCheck.py:206
+msgid "Target enemy failed, please disable Nvidia/AMD Filter or Sharpening!"
+msgstr "Не удалось захватить цель. Отключите фильтры NVIDIA/AMD и повышение резкости."
+
+msgid "Daily"
+msgstr "Ежедневные и еженедельные задачи"
+
+msgid "Dungeon"
+msgstr "Подземелья"
+
+msgid "Farm"
+msgstr "Сбор эхо стоимостью 4"
+
+#: config.py:136 src/task/BaseWWTask.py:1361
+msgid "Jump Key"
+msgstr "Клавиша прыжка"
+
+#: config.py:137 src/task/BaseWWTask.py:313
+msgid "Dodge Key"
+msgstr "Клавиша уклонения"
+
+#: config.py:138 src/combat/CombatCheck.py:242 src/combat/CombatCheck.py:246
+#: src/combat/CombatCheck.py:252 src/combat/CombatCheck.py:263
+msgid "Wheel Key"
+msgstr "Клавиша кругового меню"
+
+#: src/task/DailyTask.py:111 src/task/DailyTask.py:154 src/task/DailyTask.py:40
+#: src/task/DailyTask.py:45 src/task/DailyTask.py:49 src/task/DailyTask.py:55
+msgid "Farm Nightmare Nest for Daily Echo"
+msgstr "Получать ежедневное эхо в гнезде кошмаров"
+
+#: src/task/DailyTask.py:49 src/task/DailyTask.py:55
+msgid "Farm 1 Echo from Nightmare Nest to complete Daily Task when needed."
+msgstr "При необходимости собрать одно эхо в гнезде кошмаров для ежедневного задания."
+
+msgid "Continue Farm After Daily"
+msgstr "Продолжать сбор после ежедневных заданий"
+
+msgid "After completing daily activity, continue farming stamina until depleted."
+msgstr "После получения очков активности продолжать сбор, пока не закончатся волновые пластины."
+
+# Обозначение функциональной клавиши.
+msgid "F10"
+msgstr "F10"
+
+# Обозначение функциональной клавиши.
+msgid "F11"
+msgstr "F11"
+
+# Обозначение функциональной клавиши.
+msgid "F12"
+msgstr "F12"
+
+# Обозначение функциональной клавиши.
+msgid "F9"
+msgstr "F9"
+
+#: src/task/NightmareNestTask.py:231 src/task/NightmareNestTask.py:236
+#: src/task/NightmareNestTask.py:48 src/task/NightmareNestTask.py:50
+msgid "Nightmare Purification"
+msgstr "Очищение кошмаров"
+
+#: src/task/NightmareNestTask.py:231 src/task/NightmareNestTask.py:233
+#: src/task/NightmareNestTask.py:48 src/task/NightmareNestTask.py:50
+msgid "Tacet Discord Nest"
+msgstr "Гнездо диссонансов"
+
+#: src/task/AutoCombatTask.py:24 src/task/AutoCombatTask.py:28 src/task/AutoCombatTask.py:30
+#: src/task/AutoCombatTask.py:34 src/task/BaseCombatTask.py:1069 src/task/FarmEchoTask.py:31
+#: src/task/FarmEchoTask.py:39 src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:50
+msgid "Switch to Healer before and after Combat"
+msgstr "Выбирать целителя до и после боя"
+
+#: src/task/AutoCombatTask.py:30 src/task/AutoCombatTask.py:34 src/task/FarmEchoTask.py:44
+#: src/task/FarmEchoTask.py:50
+msgid "Better Chance to Keep Character Alive"
+msgstr "Помогает сохранить персонажа в живых."
+
+#: src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:357 src/task/EnhanceEchoTask.py:39
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:59
+msgid "Pause after Success"
+msgstr "Приостанавливать задачу при успехе"
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:59
+msgid "When a success occurs, send notification and pause task"
+msgstr "Когда подходящее эхо усилено и заблокировано, отправить уведомление и приостановить задачу."
+
+msgid "Multi Account Daily Task"
+msgstr "Ежедневные задачи (аккаунты)"
+
+#: src/task/MultiAccountDailyTask.py:94
+msgid "Automatically switch accounts and run Daily Task for each account"
+msgstr "Автоматически переключать аккаунты и выполнять ежедневные задачи на каждом."
+
+#: src/gui/MultiAccountConfigTab.py:395 src/task/MultiAccountDailyTask.py:137
+#: src/task/MultiAccountDailyTask.py:140
+msgid "Completed"
+msgstr "Завершено"
+
+#: src/task/MultiAccountDailyTask.py:223 src/task/MultiAccountDailyTask.py:249
+msgid "All Accounts"
+msgstr "Все аккаунты"
+
+#: src/task/MultiAccountDailyTask.py:195
+msgid "Switching back to login screen"
+msgstr "Возврат на экран входа"
+
+#: src/task/MultiAccountDailyTask.py:206
+msgid "Back at login screen"
+msgstr "Открыт экран входа"
+
+#: src/task/MultiAccountDailyTask.py:236 src/task/MultiAccountDailyTask.py:240
+#, python-brace-format
+msgid "Current account: {account}"
+msgstr "Текущий аккаунт: {account}"
+
+#: src/task/MultiAccountDailyTask.py:258
+#, python-brace-format
+msgid "Click next account: {account}"
+msgstr "Выбор следующего аккаунта: {account}"
+
+#: src/task/MultiAccountDailyTask.py:332
+#, python-brace-format
+msgid "Selected account: {selected}, displayed account: {displayed}"
+msgstr "Выбран аккаунт {selected}, на экране указан {displayed}."
+
+#: src/task/MultiAccountDailyTask.py:229 src/task/MultiAccountDailyTask.py:335
+#, python-brace-format
+msgid "Confirmed selected account: {account}"
+msgstr "Выбор подтверждён: {account}"
+
+#: src/task/MultiAccountDailyTask.py:338
+#, python-brace-format
+msgid "Account display does not match, retrying ({attempt}/{max_retries})"
+msgstr "На экране другой аккаунт. Повторная попытка ({attempt}/{max_retries})."
+
+#: src/task/MultiAccountDailyTask.py:341 src/task/MultiAccountDailyTask.py:342
+#, python-brace-format
+msgid ""
+"Account selection failed after {max_retries} retries; {account} is still not displayed. Continuing"
+" login attempt"
+msgstr "После {max_retries} попыток аккаунт {account} так и не появился. Продолжаем попытку входа."
+
+#: src/task/MultiAccountDailyTask.py:228 src/task/MultiAccountDailyTask.py:344
+msgid "Failed to switch account"
+msgstr "Не удалось сменить аккаунт."
+
+#: src/task/MultiAccountDailyTask.py:356
+msgid "Login successful"
+msgstr "Вход выполнен"
+
+#: src/task/DailyTask.py:223 src/task/FarmEchoTask.py:294 src/task/FarmEchoTask.py:31
+#: src/task/FarmEchoTask.py:32 src/task/FarmEchoTask.py:325 src/task/FarmEchoTask.py:344
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:46 src/task/FarmEchoTask.py:56
+msgid "Teleport to Boss"
+msgstr "Переместиться к боссу"
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:33 src/task/FarmEchoTask.py:414
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:47 src/task/FarmEchoTask.py:60
+#: src/task/FarmEchoTask.py:62 src/task/FarmEchoTask.py:64 src/task/FarmEchoTask.py:66
+msgid "Boss Level"
+msgstr "Уровень босса"
+
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:46
+msgid "Teleport to Boss in F2 Menu"
+msgstr "Перемещаться к боссу через меню F2"
+
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:47
+msgid "Choose the Lowest that Drop a Echo"
+msgstr "Выберите минимальный уровень, на котором выпадает эхо."
+
+#: src/task/DailyTask.py:223 src/task/FarmEchoTask.py:294 src/task/FarmEchoTask.py:31
+#: src/task/FarmEchoTask.py:32 src/task/FarmEchoTask.py:325 src/task/FarmEchoTask.py:57
+msgid "No"
+msgstr "Нет"
+
+#: src/task/FarmEchoTask.py:328 src/task/FarmEchoTask.py:351 src/task/FarmEchoTask.py:57
+#: src/task/FarmEchoTask.py:60
+msgid "Weekly Challenge"
+msgstr "Еженедельное испытание"
+
+#: src/task/FarmEchoTask.py:332 src/task/FarmEchoTask.py:58 src/task/FarmEchoTask.py:61
+msgid "Boss Challenge"
+msgstr "Испытание босса"
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:330 src/task/FarmEchoTask.py:40
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:51 src/task/FarmEchoTask.py:60
+msgid "Which Weekly Boss to Teleport"
+msgstr "Номер еженедельного босса для телепортации"
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:334 src/task/FarmEchoTask.py:41
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:52 src/task/FarmEchoTask.py:61
+msgid "Which Boss Challenge to Teleport"
+msgstr "Номер испытания босса для телепортации"
+
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:51 src/task/FarmEchoTask.py:52
+#: src/task/FarmEchoTask.py:53
+msgid "From Top to Bottom, Starting with 1"
+msgstr "Сверху вниз, начиная с 1"
+
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/task/BaseCombatTask.py:395
+msgid "Success"
+msgstr "Успешно"
+
+#: src/task/MultiAccountConfigTask.py:116
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+#: src/char/Rover.py:6
+msgid "Rover: Spectro"
+msgstr "Странник: свет"
+
+#: src/char/Rover.py:7
+msgid "Rover: Electro"
+msgstr "Странник: электричество"
+
+#: src/char/Rover.py:9
+msgid "Rover: Havoc"
+msgstr "Странник: тьма"
+
+#: src/char/Rover.py:8
+msgid "Rover: Aero"
+msgstr "Странник: ветер"
+
+#: src/char/Verina.py:6
+msgid "Verina"
+msgstr "Верина"
+
+#: src/char/Encore.py:6
+msgid "Encore"
+msgstr "Энкор"
+
+#: src/char/Calcharo.py:4
+msgid "Calcharo"
+msgstr "Кальчаро"
+
+#: src/char/Jianxin.py:4
+msgid "Jianxin"
+msgstr "Цзяньсинь"
+
+#: src/char/Lingyang.py:6
+msgid "Lingyang"
+msgstr "Линъян"
+
+#: src/char/Yangyang.py:4
+msgid "Yangyang"
+msgstr "Янъян"
+
+#: src/char/Chixia.py:4
+msgid "Chixia"
+msgstr "Чися"
+
+#: src/char/Baizhi.py:4
+msgid "Baizhi"
+msgstr "Байчжи"
+
+#: src/char/Sanhua.py:6
+msgid "Sanhua"
+msgstr "Саньхуа"
+
+#: src/char/Danjin.py:4
+msgid "Danjin"
+msgstr "Даньцзинь"
+
+#: src/char/Mortefi.py:4
+msgid "Mortefi"
+msgstr "Мортефи"
+
+#: src/char/Taoqi.py:4
+msgid "Taoqi"
+msgstr "Таоци"
+
+#: src/char/Yuanwu.py:4
+msgid "Yuanwu"
+msgstr "Юаньу"
+
+#: src/char/Aalto.py:6
+msgid "Aalto"
+msgstr "Аалто"
+
+#: src/char/Jiyan.py:5
+msgid "Jiyan"
+msgstr "Цзиянь"
+
+#: src/char/Yinlin.py:4
+msgid "Yinlin"
+msgstr "Иньлинь"
+
+#: src/char/Jinhsi.py:6
+msgid "Jinhsi"
+msgstr "Цзиньси"
+
+#: src/char/Changli.py:9
+msgid "Changli"
+msgstr "Чанли"
+
+#: src/char/Zhezhi.py:9
+msgid "Zhezhi"
+msgstr "Чжэчжи"
+
+#: src/task/BaseCombatTask.py:41
+msgid "Xiangli Yao"
+msgstr "Сянли Яо"
+
+#: src/task/BaseCombatTask.py:42
+msgid "Shorekeeper"
+msgstr "Хранительница Берега"
+
+#: src/char/Youhu.py:4
+msgid "Youhu"
+msgstr "Юху"
+
+#: src/char/Camellya.py:9
+msgid "Camellya"
+msgstr "Камелия"
+
+#: src/char/Lumi.py:6
+msgid "Lumi"
+msgstr "Луми"
+
+#: src/char/Carlotta.py:9
+msgid "Carlotta"
+msgstr "Карлотта"
+
+#: src/char/Roccia.py:6
+msgid "Roccia"
+msgstr "Рочча"
+
+#: src/char/Phoebe.py:17
+msgid "Phoebe"
+msgstr "Фиби"
+
+#: src/char/Brant.py:6
+msgid "Brant"
+msgstr "Брант"
+
+#: src/char/Cantarella.py:5
+msgid "Cantarella"
+msgstr "Кантарелла"
+
+#: src/char/Zani.py:20
+msgid "Zani"
+msgstr "Зани"
+
+#: src/char/Ciaccona.py:8
+msgid "Ciaccona"
+msgstr "Чакона"
+
+#: src/char/Cartethyia.py:6
+msgid "Cartethyia"
+msgstr "Картетия"
+
+#: src/char/Lupa.py:9
+msgid "Lupa"
+msgstr "Лупа"
+
+#: src/char/Phrolova.py:6
+msgid "Phrolova"
+msgstr "Фролова"
+
+#: src/Labels.py:5 src/char/Augusta.py:12 src/char/ShoreKeeper.py:17
+msgid "Augusta"
+msgstr "Августа"
+
+#: src/char/Iuno.py:6
+msgid "Iuno"
+msgstr "Юно"
+
+#: src/char/Galbrena.py:6
+msgid "Galbrena"
+msgstr "Гальбрена"
+
+#: src/char/Qiuyuan.py:6
+msgid "Qiuyuan"
+msgstr "Цююань"
+
+#: src/char/Chisa.py:6
+msgid "Chisa"
+msgstr "Тиса"
+
+#: src/task/BaseCombatTask.py:37
+msgid "Buling"
+msgstr "Булин"
+
+#: src/task/BaseCombatTask.py:39
+msgid "Lynae"
+msgstr "Линай"
+
+#: src/char/Mornye.py:5
+msgid "Mornye"
+msgstr "Морни"
+
+#: src/char/Aemeath.py:6
+msgid "Aemeath"
+msgstr "Эймис"
+
+#: src/task/BaseCombatTask.py:40
+msgid "Luuk Herssen"
+msgstr "Лук Херссен"
+
+#: src/task/BaseCombatTask.py:38
+msgid "Sigrika"
+msgstr "Сигрика"
+
+#: src/char/Hiyuki.py:4
+msgid "Hiyuki"
+msgstr "Хиюки"
+
+#: src/char/Denia.py:7
+msgid "Denia"
+msgstr "Дения"
+
+#: src/char/Lucy.py:4
+msgid "Lucy"
+msgstr "Люси"
+
+#: src/char/Rebecca.py:5
+msgid "Rebecca"
+msgstr "Ребекка"
+
+#: src/char/Lucilla.py:6
+msgid "Lucilla"
+msgstr "Люцилла"
+
+#: src/char/Suisui.py:7
+msgid "Suisui"
+msgstr "Суйсуй"
+
+msgid "自动周常乐园"
+msgstr "Еженедельный парк: автопрохождение"
+
+#: src/task/GardenTask.py:23
+msgid "Detect and click garden actions until the task is stopped."
+msgstr "Автоматически выбирать действия в парке до остановки задачи."
+
+#: src/task/DailyTask.py:21
+msgid "Check Weekly Garden"
+msgstr "Проверять еженедельный парк"
+
+msgid ""
+"After claiming daily rewards, check weekly Garden progress and run Garden Task if 6000 points has "
+"not been reached."
+msgstr ""
+"После получения ежедневных наград проверить прогресс в парке. Если набрано меньше 6000 очков, "
+"запустить задачу парка."
+
+#: config.py:139 src/task/BaseWWTask.py:1111
+msgid "Guidebook Key"
+msgstr "Клавиша справочника Соляриса"
+
+#: src/char/Rover.py:13 src/char/Rover.py:29 src/task/BaseCombatTask.py:43
+msgid "Rover"
+msgstr "Странник"
+
+#: src/char/YangYangSp.py:11 src/task/BaseCombatTask.py:44
+msgid "Yangyang: Xuanling"
+msgstr "Янъян: Сюаньлин"
+
+msgid "Merge Discarded Echoes"
+msgstr "Синтез эхо, помеченных на выброс"
+
+#: src/task/MergeEchoTask.py:18 src/task/MergeEchoTask.py:19
+msgid "Must have 1000 discarded Echo to Run, Merge discarded Echoes in full batches of 100."
+msgstr "Для запуска нужно 1000 эхо с меткой «На выброс». Синтез выполняется партиями по 100."
+
+#: config.py:140 config.py:142 src/task/EchoBoxMixin.py:83 src/task/MergeEchoTask.py:26
+msgid "Bag Key"
+msgstr "Клавиша рюкзака"
+
+#: config.py:142
+msgid "In-game hotkey used to open the Bag."
+msgstr "Игровая клавиша для открытия рюкзака."
+
+msgid "Echo"
+msgstr "Эхо"
+
+msgid "Check Discarded Echo"
+msgstr "Проверять эхо с меткой «На выброс»"
+
+msgid "After daily tasks, check for 1000 discarded Echoes and merge them."
+msgstr ""
+"После ежедневных задач проверить, набралось ли 1000 эхо с меткой «На выброс», и объединить их."
+
+#: src/task/DailyTask.py:24
+msgid "Teleport and Farm 4C Echo"
+msgstr "Телепорт за эхо стоимостью 4"
+
+#: src/task/DailyTask.py:23
+msgid "Merge Echo If discarded > 1000"
+msgstr "Синтез эхо (>1000 на выброс)"
+
+#: src/task/DailyTask.py:25
+msgid "Additional Tasks to Run After Daily Task"
+msgstr "После ежедневных задач"
+
+#: src/task/DailyTask.py:49 src/task/DailyTask.py:57
+msgid ""
+"Nightmare Nest runs after stamina farming. If Tacet Suppression yielded rewards, daily rewards are"
+" claimed before Nightmare Nest."
+msgstr ""
+"Гнездо кошмаров зачищается после расходования волновых пластин. Если получена награда зоны "
+"безмолвия, ежедневные награды забираются до зачистки гнезда."
+
+#: src/task/DailyTask.py:225 src/task/DailyTask.py:226
+msgid "Teleport and Farm 4C Echo requires \"Teleport to Boss\" to be enabled in Farm Echo Task."
+msgstr "Для сбора эхо стоимостью 4 включите «Переместиться к боссу» в настройках задачи сбора эхо."
+
+#: src/task/DailyTask.py:233 src/task/DailyTask.py:234
+msgid "Auto Farm all Nightmare Nest requires at least one \"Which to Farm\" option."
+msgstr "Для зачистки гнёзд кошмаров выберите хотя бы одну цель в поле «Что добывать»."
+
+#: src/task/DailyTask.py:176
+msgid "Daily Task Completed"
+msgstr "Ежедневные задачи завершены"
+
+#: src/task/DailyTask.py:268
+msgid "Daily task completed, start teleport to farm 4C echo"
+msgstr "Ежедневные задачи завершены. Начинаем перемещение для сбора эхо стоимостью 4."
+
+#: src/task/BaseWWTask.py:715
+msgid "can't find dialog right button"
+msgstr "Правая кнопка диалога не найдена."
+
+#: src/task/BaseWWTask.py:731
+msgid "can't find dialog left button"
+msgstr "Левая кнопка диалога не найдена."
+
+#: src/task/AutoCombatTask.py:20
+msgid "⚔️ Auto Combat"
+msgstr "⚔️ Автобой"
+
+#: src/task/AutoLoginTask.py:15
+msgid "🔑 Auto Login"
+msgstr "🔑 Автовход в игру"
+
+#: src/task/AutoPickTask.py:16
+msgid "🌸 Auto Pick"
+msgstr "🌸 Автоподбор"
+
+#: src/task/ChangeEchoTask.py:22
+msgid "🎛️ 批量修改声骸主属性(仅支持简中游戏语言)"
+msgstr "🎛️ Массовая смена основной характеристики эхо (язык игры — упрощённый китайский)"
+
+#: src/task/DailyTask.py:34
+msgid "📅 Daily Task"
+msgstr "📅 Ежедневные задачи"
+
+#: src/task/DiagnosisTask.py:14
+msgid "🩺 Diagnosis"
+msgstr "🩺 Диагностика"
+
+#: src/task/EnhanceEchoTask.py:23
+msgid "⬆️ 批量强化声骸(游戏与okww语言必须为简体/繁体中文)"
+msgstr "⬆️ Массовое усиление эхо (язык игры и OK-WW — упрощённый или традиционный китайский)"
+
+#: src/char/Carlotta.py:185 src/task/FarmEchoTask.py:27
+msgid "🌀 Farm 4C Echo in Dungeon/World"
+msgstr "🌀 Сбор эхо стоимостью 4"
+
+#: src/task/FarmMapTask.py:153
+msgid "🗺️ Farm Map with Star Path"
+msgstr "🗺️ Сбор по звёздным меткам"
+
+#: src/task/FastTravelTask.py:14
+msgid "✈️ Fast Travel"
+msgstr "✈️ Быстрое перемещение"
+
+#: src/task/FiveToOneTask.py:18
+msgid "♻️ 数据坞五合一"
+msgstr "♻️ Банк данных: пять эхо в одно"
+
+#: src/task/ForgeryTask.py:14
+msgid "⚒️ Forgery Challenge"
+msgstr "⚒️ Испытание синтеза"
+
+#: src/task/GardenTask.py:19
+msgid "🎡 自动周常乐园"
+msgstr "🎡 Еженедельный парк: автопрохождение"
+
+#: src/task/MergeEchoTask.py:14
+msgid "♻️ Merge Discarded Echoes"
+msgstr "♻️ Синтез эхо, помеченных на выброс"
+
+#: src/task/MouseResetTask.py:15
+msgid "🖱️ Prevent Wuthering Waves from moving the mouse"
+msgstr "🖱️ Запретить игре двигать курсор"
+
+#: src/task/MultiAccountDailyTask.py:90
+msgid "👥 Multi Account Daily Task"
+msgstr "👥 Ежедневные задачи (аккаунты)"
+
+#: src/task/NightmareNestTask.py:35
+msgid "🌙 Nightmare Nest Task"
+msgstr "🌙 Гнёзда кошмаров"
+
+#: src/task/SimulationTask.py:14
+msgid "🧪 Simulation Challenge"
+msgstr "🧪 Симуляционное испытание"
+
+#: src/task/SkipDialogTask.py:15
+msgid "⏭️ Skip Dialog during Quests"
+msgstr "⏭️ Пропускать диалоги в заданиях"
+
+#: src/task/TacetTask.py:16
+msgid "🌊 Tacet Suppression"
+msgstr "🌊 Зона безмолвия"
+
+#: src/task/ChangeEchoTask.py:26
+msgid "点击B进入背包, 在过滤器中选择需要修改主属性的声骸, 并按照等级从0排序后开始."
+msgstr ""
+"Откройте рюкзак клавишей B, отфильтруйте эхо для смены основной характеристики и отсортируйте их "
+"по уровню, начиная с 0. Затем запустите задачу."
+
+#: src/task/EnhanceEchoTask.py:27
+msgid "点击B进入背包, 在过滤器中选择需要强化的声骸, 并按照等级从0排序后开始."
+msgstr ""
+"Откройте рюкзак клавишей B, отфильтруйте эхо для усиления и отсортируйте их по уровню, начиная с "
+"0. Затем запустите задачу."
+
+#: src/task/FiveToOneTask.py:17
+msgid "游戏与okww语言必须为简体/繁体中文,必须16:9分辨率,使用1600x900以上分辨率, 勾选需要的, 没勾的都会自动合成"
+msgstr ""
+"В игре и OK-WW должен быть выбран упрощённый или традиционный китайский. Требуется разрешение от "
+"1600x900 с соотношением сторон 16:9. Отметьте эхо, которые хотите оставить. Остальные будут "
+"объединены."
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "No shared code is available for this team."
+msgstr "Для этого отряда нет кода для обмена."
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Version"
+msgstr "Версия"
+
+#: src/task/EchoBoxMixin.py:30
+msgid "Cancel"
+msgstr "Отмена"
+
+#: src/gui/MultiAccountConfigDialog.py:11 src/gui/MultiAccountConfigTab.py:275
+msgid "Close"
+msgstr "Закрыть"
+
+#: src/char/JingRan.py:6
+msgid "JingRan"
+msgstr "Цзинжань"
+
+#: src/task/MultiAccountConfigTask.py:31
+msgid "Multi Account Config Task"
+msgstr "Запуск задач для нескольких аккаунтов"
+
+#: src/task/MultiAccountConfigTask.py:34
+msgid "Log in to accounts in card order and run tasks with independent configurations"
+msgstr "Входить в аккаунты по порядку карточек и выполнять задачи с индивидуальными настройками."
+
+#: src/char/Hsin.py:7
+msgid "Hsin"
+msgstr "Синь"
+
+#: src/task/FarmEchoTask.py:336 src/task/FarmEchoTask.py:58 src/task/FarmEchoTask.py:63
+msgid "Special Nightmare"
+msgstr "Особый кошмар"
+
+#: src/task/FarmEchoTask.py:31 src/task/FarmEchoTask.py:338 src/task/FarmEchoTask.py:42
+#: src/task/FarmEchoTask.py:44 src/task/FarmEchoTask.py:53 src/task/FarmEchoTask.py:63
+msgid "Which Special Nightmare to Teleport"
+msgstr "Номер особого кошмара для телепортации"
+
+#: src/game_launcher.py:10
+msgid "Failed to read game assets quality config. Starting with HD assets."
+msgstr "Не удалось прочитать настройки качества игровых ресурсов. Игра запустится с ресурсами HD."
+
+#: config.py:147 src/char/Roccia.py:9
+msgid "Roccia C6"
+msgstr "Рочча C6 (основной боец)"
+
+#: src/char/CharFactory.py:223
+#, python-brace-format
+msgid "could not find char {index} {info} {highest_confidence}"
+msgstr "Не удалось распознать персонажа {index}: {info}. Уверенность: {highest_confidence}."
+
+#: src/combat/CombatCheck.py:245
+msgid "can not open wheel"
+msgstr "Не удалось открыть круговое меню инструментов."
+
+#: src/combat/CombatCheck.py:172 src/combat/CombatCheck.py:173
+msgid "on_combat_check failed"
+msgstr "Не удалось определить состояние боя."
+
+#: src/combat/CombatCheck.py:210
+#, python-brace-format
+msgid "enter combat {has_lavitator}"
+msgstr "Начало боя. Состояние левитатора: {has_lavitator}"
+
+#: src/task/AutoCombatTask.py:90
+msgid "Characters dead"
+msgstr "Персонажи погибли"
+
+#: src/task/BaseCombatTask.py:339 src/task/FarmEchoTask.py:697
+msgid "click m to open the map"
+msgstr "Нажмите M, чтобы открыть карту."
+
+#: src/task/BaseCombatTask.py:473
+msgid "Abyss start prompt disappeared, force enter combat"
+msgstr "Подсказка о начале испытания Бездны исчезла. Принудительный переход в бой."
+
+#: src/task/BaseCombatTask.py:334 src/task/BaseCombatTask.py:361
+msgid "Can not find a teleport to heal"
+msgstr "Точка телепортации для лечения не найдена."
+
+#: src/task/BaseCombatTask.py:374 src/task/FarmEchoTask.py:708
+msgid "Can not find the travel button"
+msgstr "Кнопка быстрого перемещения не найдена."
+
+#: src/task/BaseCombatTask.py:389
+msgid "raise_not_in_combat char dead"
+msgstr "Персонаж погиб и вышел из боя."
+
+#: src/task/BaseCombatTask.py:588 src/task/BaseWWTask.py:532
+msgid "wait condition failed while walking"
+msgstr "При ходьбе ожидаемое условие не выполнилось."
+
+#: src/task/BaseCombatTask.py:1104
+#, python-brace-format
+msgid "set_key {key} to {name}"
+msgstr "Клавиша {key} распознана как {name}."
+
+#: src/task/BaseCombatTask.py:569
+msgid "Could not reach the Abyss challenge start"
+msgstr "Не удалось добраться до начала испытания Бездны."
+
+#: src/task/BaseCombatTask.py:571
+msgid "Could not load the Abyss team"
+msgstr "Не удалось загрузить отряд для Бездны."
+
+#: src/task/BaseCombatTask.py:1182
+#, python-brace-format
+msgid "loaded chars success {c} {confidence}"
+msgstr "Персонажи распознаны: {c}. Уверенность: {confidence}."
+
+#: src/task/BaseWWTask.py:624
+msgid "start walk_to_treasure"
+msgstr "Персонаж направляется к награде."
+
+#: src/task/BaseWWTask.py:936
+#, python-brace-format
+msgid "angle: {my_angle}, to_turn: {to_turn}"
+msgstr "Текущий угол: {my_angle}. Угол поворота: {to_turn}."
+
+#: src/task/BaseWWTask.py:1085
+#, python-brace-format
+msgid "open_boss_book {name}"
+msgstr "Открываем раздел поиска боссов: {name}."
+
+#: src/task/BaseWWTask.py:1112
+#, python-brace-format
+msgid "click {book_key} to open the book"
+msgstr "Нажмите {book_key}, чтобы открыть справочник."
+
+#: src/task/BaseWWTask.py:80
+msgid "zoom map to max"
+msgstr "Увеличиваем масштаб карты до максимума."
+
+#: src/task/BaseWWTask.py:927
+#, python-brace-format
+msgid "Can not find {feature} on minimap"
+msgstr "На мини-карте не найдено: {feature}."
+
+#: src/task/BaseWWTask.py:990
+#, python-brace-format
+msgid "changed direction {angle} {current_direction} -> {new_direction}"
+msgstr "Поворот на {angle}: {current_direction} → {new_direction}."
+
+#: src/task/BaseWWTask.py:1038
+msgid "monthly_card found click"
+msgstr "Обнаружена награда месячной подписки. Получаем её."
+
+#: src/task/BaseWWTask.py:1115
+#, python-brace-format
+msgid "send {book_key} key to open"
+msgstr "Нажимаем {book_key}, чтобы открыть."
+
+#: src/task/BaseWWTask.py:1117
+msgid "send f2 key mouse key to open the book"
+msgstr "Открываем справочник клавишей F2 и щелчком мыши."
+
+#: src/task/BaseWWTask.py:1331
+msgid "can't find boss_proceed"
+msgstr "Кнопка перехода к испытанию не найдена."
+
+#: src/task/BaseWWTask.py:264
+msgid "find_function not found, change to opposite direction"
+msgstr "Подсказка взаимодействия не найдена. Меняем направление на противоположное."
+
+#: src/task/BaseWWTask.py:501
+msgid "cant find the f to enter"
+msgstr "Подсказка входа с клавишей F не найдена."
+
+#: src/task/BaseWWTask.py:627
+msgid "can not walk to treasure!"
+msgstr "Не удалось подойти к награде."
+
+#: src/task/BaseWWTask.py:646
+#, python-brace-format
+msgid "yolo found echo {echos}"
+msgstr "YOLO обнаружила эхо: {echos}."
+
+#: src/task/BaseWWTask.py:817
+msgid "Close the notice!"
+msgstr "Закрываем объявление."
+
+#: src/task/BaseWWTask.py:847
+msgid "Game update completed; the game will restart"
+msgstr "Игра обновлена и будет перезапущена."
+
+#: src/task/BaseWWTask.py:850
+#, python-brace-format
+msgid "start_device end {result}"
+msgstr "Запуск устройства завершён: {result}."
+
+#: src/task/BaseWWTask.py:1230
+msgid "must be in game world and in teams"
+msgstr "Войдите в открытый мир с собранным отрядом."
+
+#: src/task/BaseWWTask.py:296
+msgid "not on the wall, stop running"
+msgstr "Персонаж покинул стену. Останавливаем бег."
+
+#: src/task/BaseWWTask.py:300
+msgid "on the wall, start running"
+msgstr "Персонаж на стене. Начинаем бег."
+
+#: src/task/BaseWWTask.py:843
+msgid "Click the Agree button!"
+msgstr "Нажимаем «Согласиться»."
+
+#: src/task/BaseWWTask.py:857
+#, python-brace-format
+msgid "Click Start Game! {start}"
+msgstr "Нажимаем «Начать игру»: {start}"
+
+#: src/task/BaseWWTask.py:866
+#, python-brace-format
+msgid "wait_login {switch_login} {boxes}"
+msgstr "Ожидание входа: {switch_login} {boxes}"
+
+#: src/task/BaseWWTask.py:1322
+msgid "can't find boss_proceed after scroll"
+msgstr "После прокрутки кнопка перехода к испытанию не найдена."
+
+#: src/task/BaseWWTask.py:837
+msgid "Click the Login button!"
+msgstr "Нажимаем «Войти»."
+
+#: src/task/BaseWWTask.py:1104
+#, python-brace-format
+msgid "unknown_lang {name}"
+msgstr "Неподдерживаемый язык: {name}."
+
+#: src/task/ChangeEchoTask.py:53 src/task/EnhanceEchoTask.py:85
+msgid "Start after filtering Echoes on the bag's Echo screen!"
+msgstr "Откройте раздел эхо в рюкзаке и задайте фильтры перед запуском."
+
+#: src/task/ChangeEchoTask.py:59
+#, python-brace-format
+msgid "No more Echoes to modify. Finished! Enhanced: {total}, matching: {matching}"
+msgstr "Больше нет эхо для изменения. Усилено: {total}. Подходящих: {matching}."
+
+#: src/task/ChangeEchoTask.py:80
+msgid "Cannot find the current main stat!"
+msgstr "Не удалось определить текущую основную характеристику."
+
+#: src/task/ChangeEchoTask.py:82
+msgid "The target stat matches the current stat. Change the Echo filter!"
+msgstr "Целевая характеристика уже установлена. Измените фильтр эхо."
+
+#: src/task/ChangeEchoTask.py:65 src/task/EnhanceEchoTask.py:96
+#, python-brace-format
+msgid "Cannot open screenshot folder: {e}"
+msgstr "Не удалось открыть папку со снимками: {e}"
+
+#: src/task/DailyTask.py:272 src/task/DailyTask.py:273
+msgid "check weekly garden"
+msgstr "Проверяем еженедельный парк."
+
+#: src/task/DailyTask.py:290 src/task/DailyTask.py:291
+msgid "check discarded echo"
+msgstr "Проверяем эхо с меткой «На выброс»."
+
+#: src/task/DailyTask.py:313
+msgid "battle pass"
+msgstr "Получаем награды боевого пропуска."
+
+#: src/task/DailyTask.py:334
+msgid "open_daily"
+msgstr "Открываем ежедневные задания."
+
+#: src/task/DailyTask.py:388
+msgid "claim daily reward via  coordinate"
+msgstr "Получаем ежедневную награду нажатием по координатам."
+
+#: src/task/DailyTask.py:280
+msgid "weekly garden not completed, run GardenTask"
+msgstr "Еженедельный парк ещё не пройден. Запускаем задачу."
+
+msgid "can not battle pass, maybe ended"
+msgstr "Не удалось получить награду боевого пропуска. Возможно, сезон закончился."
+
+#: src/task/DailyTask.py:385
+msgid "no_boss_proceed, click claim"
+msgstr "Кнопки перехода нет. Нажимаем «Получить»."
+
+#: src/task/DailyTask.py:278
+msgid "weekly garden already completed"
+msgstr "Еженедельный парк уже пройден."
+
+#: src/task/DailyTask.py:285
+msgid "GardenTask Failed"
+msgstr "Не удалось завершить задачу парка."
+
+#: src/task/DailyTask.py:300
+msgid "MergeEchoTask Failed"
+msgstr "Не удалось завершить синтез эхо."
+
+#: src/task/DailyTask.py:159
+msgid "NightmareNestTask Failed"
+msgstr "Не удалось зачистить гнездо кошмаров."
+
+#: src/task/DomainTask.py:77
+msgid "farm_domain: death recovered, re-enter from F2 book"
+msgstr "Персонаж воскрешён. Возвращаемся в подземелье через справочник (F2)."
+
+#: src/task/DomainTask.py:86
+msgid "\"self.stamina_once\" must be override"
+msgstr "Необходимо переопределить «self.stamina_once»."
+
+#: src/task/DomainTask.py:72
+#, python-brace-format
+msgid "farm_domain: exceeded recovery retries ({max_recovery_retries}), stop farming"
+msgstr ""
+"Достигнут предел попыток восстановления ({max_recovery_retries}). Сбор в подземелье остановлен."
+
+#: src/task/DomainTask.py:99
+msgid "farm_in_domain: death recovered, exiting domain"
+msgstr "Персонаж воскрешён. Выходим из подземелья."
+
+#: src/task/EnhanceEchoTask.py:327
+msgid "Does not meet the requirements; discarding"
+msgstr "Эхо не соответствует условиям. Помечаем на выброс."
+
+#: src/task/EnhanceEchoTask.py:356
+msgid "Succeeded and locked"
+msgstr "Подходящее эхо заблокировано."
+
+#: src/task/EnhanceEchoTask.py:264 src/task/EnhanceEchoTask.py:284
+msgid "The first substat must be valid; discarding"
+msgstr "Первая дополнительная характеристика не подходит. Помечаем эхо на выброс."
+
+#: src/task/EnhanceEchoTask.py:290
+msgid "Not enough remaining slots for the required valid substats; discarding"
+msgstr ""
+"Оставшихся ячеек недостаточно для нужного числа подходящих характеристик. Помечаем эхо на выброс."
+
+#: src/task/EnhanceEchoTask.py:323
+msgid "Failed to discard!"
+msgstr "Не удалось пометить эхо на выброс."
+
+#: src/task/EnhanceEchoTask.py:354
+msgid "Failed to lock!"
+msgstr "Не удалось заблокировать эхо."
+
+#: src/task/EnhanceEchoTask.py:358
+msgid "Matching Echo found; task paused"
+msgstr "Найдено подходящее эхо. Задача приостановлена."
+
+#: src/task/EnhanceEchoTask.py:90
+#, python-brace-format
+msgid "No more Echoes to enhance. Finished! Enhanced: {total}, matching: {matching}"
+msgstr "Больше нет эхо для усиления. Усилено: {total}. Подходящих: {matching}."
+
+#: src/task/EnhanceEchoTask.py:139
+#, python-brace-format
+msgid "ocr values: {texts}"
+msgstr "Результат распознавания текста: {texts}"
+
+#: src/task/EnhanceEchoTask.py:274
+#, python-brace-format
+msgid ""
+"Cannot obtain both CRIT stats ({missing_crit} missing, {remaining_slots} slots left); discarding"
+msgstr ""
+"Не удастся получить обе критические характеристики: недостающих характеристик — {missing_crit}, "
+"свободных ячеек — {remaining_slots}. Помечаем эхо на выброс."
+
+#: src/task/EnhanceEchoTask.py:280
+#, python-brace-format
+msgid "Combined CRIT score {total_score:.1f} < {minimum}; discarding"
+msgstr ""
+"Суммарная оценка критических характеристик: {total_score:.1f} < {minimum}. Помечаем эхо на выброс."
+
+#: src/task/EnhanceEchoTask.py:315
+msgid "Cannot determine the Echo's discard state!"
+msgstr "Не удалось определить, помечено ли эхо на выброс."
+
+#: src/task/EnhanceEchoTask.py:319
+msgid "Discarded successfully!"
+msgstr "Эхо помечено на выброс."
+
+#: src/task/EnhanceEchoTask.py:346
+msgid "Cannot determine the Echo's lock state!"
+msgstr "Не удалось определить, заблокировано ли эхо."
+
+#: src/task/EnhanceEchoTask.py:350
+msgid "Locked successfully!"
+msgstr "Эхо заблокировано."
+
+#: src/task/EnhanceEchoTask.py:119
+msgid "Enable staged material insertion in enhancement settings!"
+msgstr "Включите поэтапное добавление материалов в настройках усиления."
+
+#: src/task/EnhanceEchoTask.py:125
+msgid "Enable simultaneous tuning in enhancement settings!"
+msgstr "Включите одновременную настройку эхо в параметрах усиления."
+
+#: src/task/EnhanceEchoTask.py:127
+msgid "Cannot find Enhance and Tune!"
+msgstr "Кнопка усиления с настройкой эхо не найдена."
+
+#: src/task/EnhanceEchoTask.py:236
+#, python-brace-format
+msgid "Invalid substat {p} before both CRIT stats; discarding"
+msgstr ""
+"До получения обеих критических характеристик выпала неподходящая: {p}. Помечаем эхо на выброс."
+
+#: src/task/EnhanceEchoTask.py:251
+#, python-brace-format
+msgid "First CRIT Rate {v} < {minimum}; discarding"
+msgstr ""
+"Первая критическая характеристика — шанс критического удара: {v} < {minimum}. Помечаем эхо на "
+"выброс."
+
+#: src/task/EnhanceEchoTask.py:260
+#, python-brace-format
+msgid "First CRIT DMG {v} < {minimum}; discarding"
+msgstr ""
+"Первая критическая характеристика — критический урон ({v}). Половина значения ниже порога "
+"{minimum}. Помечаем эхо на выброс."
+
+#: src/task/FarmEchoTask.py:158 src/task/FarmEchoTask.py:291
+#, python-brace-format
+msgid "in_realm: {_in_realm}"
+msgstr "В подземелье: {_in_realm}"
+
+#: src/task/FarmEchoTask.py:322
+#, python-brace-format
+msgid "teleport_to_boss prepared as {walk_result}"
+msgstr "Результат подготовки к телепортации к боссу: {walk_result}"
+
+#: src/task/FarmEchoTask.py:363
+msgid "walk after boss teleport until combat or F"
+msgstr "После телепортации идём до начала боя или появления подсказки F."
+
+#: src/task/FarmEchoTask.py:309 src/task/FarmEchoTask.py:320 src/task/FarmEchoTask.py:370
+msgid "Teleport to boss failed"
+msgstr "Не удалось переместиться к боссу."
+
+#: src/task/FarmEchoTask.py:396
+msgid "Teleport to boss failed: can not walk to combat or F"
+msgstr "После телепортации не удалось вступить в бой или найти подсказку F."
+
+#: src/task/FarmEchoTask.py:433
+msgid "_has_treasure = True"
+msgstr "Награда доступна (_has_treasure = True)."
+
+#: src/task/FarmEchoTask.py:454
+#, python-brace-format
+msgid "profile: {boss} {settings}"
+msgstr "Профиль босса: {boss} {settings}"
+
+#: src/task/FarmEchoTask.py:618
+#, python-brace-format
+msgid "teleport_to_nearest_boss {box}"
+msgstr "Перемещаемся к ближайшему боссу: {box}"
+
+#: src/task/FarmEchoTask.py:400
+msgid "Teleport to boss failed: can not find F before entering realm"
+msgstr "Перед входом в подземелье не найдена подсказка F. Не удалось переместиться к боссу."
+
+#: src/task/FarmEchoTask.py:422
+#, python-brace-format
+msgid "Can not find boss level {boss_level}"
+msgstr "Не найден босс уровня {boss_level}."
+
+#: src/task/FarmEchoTask.py:599
+#, python-brace-format
+msgid "teleport_to_nearest_boss {aim_boss}"
+msgstr "Перемещаемся к ближайшему боссу: {aim_boss}"
+
+#: src/task/FarmEchoTask.py:687
+msgid "Can not find the boss octagon on map"
+msgstr "Восьмиугольная метка босса на карте не найдена."
+
+#: src/task/FarmEchoTask.py:720
+msgid "scroll_and_click_buttons"
+msgstr "Прокручиваем список и нажимаем кнопки."
+
+#: src/task/FarmEchoTask.py:193
+msgid "start wait in combat"
+msgstr "Ожидаем начала боя."
+
+#: src/task/FarmEchoTask.py:199
+#, python-brace-format
+msgid "combat_wait_time: {combat_wait_time}"
+msgstr "Задержка перед боем: {combat_wait_time}"
+
+#: src/task/FarmEchoTask.py:464
+#, python-brace-format
+msgid "Night elapsed: {night_elapsed:.1f}s"
+msgstr "Прошло с начала ночи: {night_elapsed:.1f} с"
+
+#: src/task/FarmEchoTask.py:594
+msgid "boss not found"
+msgstr "Босс не найден."
+
+#: src/task/FarmEchoTask.py:237
+msgid "farm 4c: death recovered, teleport to boss again"
+msgstr "Персонаж воскрешён. Снова перемещаемся к боссу для сбора эхо стоимостью 4."
+
+#: src/task/FarmEchoTask.py:342
+#, python-brace-format
+msgid "Unknown Teleport to Boss config: {teleport_to_boss}"
+msgstr "Неизвестная настройка телепортации к боссу: {teleport_to_boss}"
+
+#: src/task/FarmEchoTask.py:231
+#, python-brace-format
+msgid "farm 4c: exceeded recovery retries ({max_recovery_retries}), stop farming"
+msgstr ""
+"Достигнут предел попыток восстановления ({max_recovery_retries}). Сбор эхо стоимостью 4 "
+"остановлен."
+
+#: src/task/FarmEchoTask.py:245
+msgid "Farm failed after walking into boss combat, teleporting again"
+msgstr "После сближения с боссом бой не удался. Повторяем телепортацию."
+
+#: src/task/FarmEchoTask.py:484
+msgid "Fenrico teleport_to_nearest_boss failed"
+msgstr "Не удалось переместиться к ближайшей точке у Фенрико."
+
+#: src/task/FarmEchoTask.py:186
+msgid "not in combat try click restart"
+msgstr "Бой не начался. Пробуем нажать «Повторить испытание»."
+
+#: src/task/FarmMapTask.py:52
+#, python-brace-format
+msgid "Loaded {loaded} from {total} Stars"
+msgstr "Загружено звёздных меток: {loaded} из {total}."
+
+#: src/task/FarmMapTask.py:104
+msgid "can not find my cords on big map!"
+msgstr "Не удалось определить положение персонажа на карте мира."
+
+#: src/task/FarmMapTask.py:207
+msgid "cannot find any stars, stop farming"
+msgstr "Звёздные метки не найдены. Сбор остановлен."
+
+#: src/task/FarmMapTask.py:210
+#, python-brace-format
+msgid "reached star {star} {distance} {star_move_distance_threshold}"
+msgstr "Достигнута метка {star}. Расстояние: {distance}, порог: {star_move_distance_threshold}."
+
+#: src/task/FarmMapTask.py:219
+msgid "too far from next star, stop farming"
+msgstr "Следующая метка слишком далеко. Сбор остановлен."
+
+#: src/task/FiveToOneTask.py:53
+msgid "Starting task"
+msgstr "Запуск задачи"
+
+#: src/task/FiveToOneTask.py:55
+msgid "On the main screen"
+msgstr "На основном экране"
+
+#: src/task/FiveToOneTask.py:64
+msgid "Five-to-one merge completed!"
+msgstr "Синтез «пять в одно» завершён."
+
+#: src/task/FiveToOneTask.py:78
+#, python-brace-format
+msgid "keeps: {count} set_name: {set_name} keep: {keeps}"
+msgstr "Оставлено: {count}. Набор: {set_name}. Что сохранить: {keeps}."
+
+#: src/task/FiveToOneTask.py:80
+msgid "Keep all; skipping"
+msgstr "Выбраны все характеристики. Пропускаем."
+
+#: src/task/FiveToOneTask.py:83
+msgid "ATK% not selected; skipping step two"
+msgstr "Атака в процентах (ATK%) не выбрана. Пропускаем второй шаг."
+
+#: src/task/FiveToOneTask.py:104
+#, python-brace-format
+msgid "Failed to recognize stat list! {choices}"
+msgstr "Не удалось распознать список характеристик: {choices}"
+
+#: src/task/FiveToOneTask.py:138
+#, python-brace-format
+msgid "Fewer than 5 Echoes in {set_name}"
+msgstr "В наборе «{set_name}» меньше пяти эхо."
+
+#: src/task/FiveToOneTask.py:121
+#, python-brace-format
+msgid "Not in configuration: {set_name} {name}; selecting for merge!"
+msgstr "В настройках сохранения нет сочетания «{set_name} / {name}». Выбираем для синтеза."
+
+#: src/task/BaseWWTask.py:1305 src/task/ForgeryTask.py:68 src/task/TacetTask.py:156
+#, python-brace-format
+msgid "Index out of range, max is {total_number}"
+msgstr "Индекс вне диапазона. Максимум: {total_number}."
+
+#: src/task/GardenTask.py:38 src/task/GardenTask.py:87
+msgid "Garden task completed; limit reached"
+msgstr "Лимит достигнут. Задача парка завершена."
+
+#: src/task/GardenTask.py:98
+#, python-brace-format
+msgid "Garden current: {current}"
+msgstr "Прогресс в парке: {current}"
+
+#: src/task/GardenTask.py:66
+#, python-brace-format
+msgid "click {name} {confidence:.3f}"
+msgstr "Нажимаем «{name}». Уверенность: {confidence:.3f}."
+
+#: src/task/GardenTask.py:49
+msgid "click garden_get_confirm"
+msgstr "Подтверждаем получение награды в парке."
+
+#: src/task/MergeEchoTask.py:34
+#, python-brace-format
+msgid "can not open bag with hotkey {hotkey}"
+msgstr "Не удалось открыть рюкзак клавишей {hotkey}."
+
+#: src/task/MergeEchoTask.py:88
+msgid "All full batches of discarded Echoes have been merged."
+msgstr "Все полные партии эхо с меткой «На выброс» объединены."
+
+#: src/task/MergeEchoTask.py:48
+msgid "Must have 1000 discarded Echo to Run"
+msgstr "Для запуска нужно не менее 1000 эхо с меткой «На выброс»."
+
+#: src/task/MultiAccountConfigTask.py:59
+msgid "Add accounts and save the configuration first."
+msgstr "Сначала добавьте аккаунты и сохраните настройки."
+
+#: src/task/MultiAccountConfigTask.py:188
+#, python-brace-format
+msgid "ComboBox account switch failed; falling back to OCR: {error_type}"
+msgstr "Не удалось сменить аккаунт через список. Используем OCR: {error_type}."
+
+#: src/task/MultiAccountConfigTask.py:204
+#, python-brace-format
+msgid "Account confirmation mismatch; retrying {attempt}/5"
+msgstr "Выбран другой аккаунт. Повторная попытка: {attempt}/5."
+
+#: src/task/MultiAccountConfigTask.py:206
+#, python-brace-format
+msgid "Cannot confirm target account {account}; stopping login."
+msgstr "Не удалось подтвердить выбор аккаунта {account}. Вход остановлен."
+
+#: src/task/MultiAccountConfigTask.py:230
+#, python-brace-format
+msgid "{account} logged in successfully"
+msgstr "Вход в аккаунт {account} выполнен."
+
+#: src/task/MultiAccountConfigTask.py:72
+#, python-brace-format
+msgid "Failed to save account run history: {error}"
+msgstr "Не удалось сохранить историю запусков аккаунта: {error}"
+
+#: src/task/MultiAccountConfigTask.py:177 src/task/MultiAccountConfigTask.py:199
+#, python-brace-format
+msgid "Account {account} not found in the login list"
+msgstr "Аккаунт {account} не найден в списке входа."
+
+#: src/task/MultiAccountConfigTask.py:180
+msgid "ComboBox account selection had no effect."
+msgstr "Выбор в списке не сменил аккаунт."
+
+#: src/task/MultiAccountConfigTask.py:183
+msgid "Current ComboBox account does not match the target."
+msgstr "В списке выбран другой аккаунт."
+
+#: src/task/MultiAccountConfigTask.py:95
+msgid "Login successful; task is set to None, skipping."
+msgstr "Вход выполнен. Задача не назначена и будет пропущена."
+
+#: src/task/MultiAccountDailyTask.py:309
+msgid "click drop down no effect"
+msgstr "Список не открылся после нажатия."
+
+#: src/task/NightmareNestTask.py:60 src/task/NightmareNestTask.py:73
+msgid "opened gray_book_boss"
+msgstr "Открыт раздел поиска боссов."
+
+#: src/task/NightmareNestTask.py:243
+msgid "go nightmare"
+msgstr "Направляемся к гнезду кошмаров."
+
+#: src/task/NightmareNestTask.py:248
+msgid "go nightmare scroll"
+msgstr "Ищем гнездо кошмаров в списке."
+
+#: src/task/NightmareNestTask.py:173
+msgid "nightmare nest: combat detected after pickup"
+msgstr "После подбора эхо в гнезде кошмаров начался бой."
+
+#: src/task/NightmareNestTask.py:205
+#, python-brace-format
+msgid "nightmare nest unreachable, skip this run: {cache_key}"
+msgstr "Гнездо кошмаров недоступно. Пропускаем в этом запуске: {cache_key}"
+
+#: src/task/NightmareNestTask.py:207
+msgid "nightmare nest unreachable, skip this run"
+msgstr "Гнездо кошмаров недоступно. Пропускаем в этом запуске."
+
+#: src/task/NightmareNestTask.py:133
+msgid "nightmare nest: death recovered, re-enter from F2 book"
+msgstr "Персонаж воскрешён. Возвращаемся в гнездо кошмаров через справочник (F2)."
+
+#: src/task/NightmareNestTask.py:138
+msgid "Captured echo during combat, skipping search."
+msgstr "Эхо поглощено во время боя. Поиск пропущен."
+
+#: src/task/NightmareNestTask.py:169
+msgid "farm echo walk find true"
+msgstr "Эхо найдено во время ходьбы."
+
+#: src/task/NightmareNestTask.py:275
+#, python-brace-format
+msgid "{count_box} is not complete"
+msgstr "Ещё не завершено: {count_box}"
+
+#: src/task/NightmareNestTask.py:151
+msgid "no echo collected, re-teleport to current nest as fallback"
+msgstr "Эхо не получено. Возвращаемся телепортацией в это же гнездо."
+
+#: src/task/NightmareNestTask.py:266
+#, python-brace-format
+msgid "skip cached unreachable nightmare nest: {cache_key}"
+msgstr "Пропускаем ранее отмеченное недоступное гнездо кошмаров: {cache_key}"
+
+#: src/task/NightmareNestTask.py:130
+#, python-brace-format
+msgid "nightmare nest: died {deaths} times, skip this run: {cache_key}"
+msgstr "Число смертей в гнезде: {deaths}. Пропускаем его в этом запуске: {cache_key}"
+
+#: src/task/NightmareNestTask.py:166
+msgid "farm echo walk find true after re-teleport"
+msgstr "После повторной телепортации эхо найдено во время ходьбы."
+
+#: src/task/SkipDialogTask.py:34
+#, python-brace-format
+msgid "click {click}"
+msgstr "Нажимаем: {click}"
+
+#: src/task/TacetTask.py:111
+msgid "is not claim treasure, restart challenge"
+msgstr "Предложение получить награду не появилось. Повторяем испытание."
+
+#: src/task/TacetTask.py:104
+msgid "farm_tacet: death recovered, re-enter from F2 book"
+msgstr "Персонаж воскрешён. Возвращаемся в зону безмолвия через справочник (F2)."
+
+#: src/task/TacetTask.py:101
+#, python-brace-format
+msgid "farm_tacet: exceeded recovery retries ({max_recovery_retries}), stop farming"
+msgstr ""
+"Достигнут предел попыток восстановления ({max_recovery_retries}). Сбор в зоне безмолвия "
+"остановлен."
+
+#: src/task/GardenTask.py:75
+#, python-brace-format
+msgid "Garden finished: {texts}"
+msgstr "Задача парка завершена: {texts}"
+
+#: src/task/account/MultiAccountConfigStore.py:44
+#, python-brace-format
+msgid "Task is not registered or has been removed: {module}.{class_name}"
+msgstr "Задача не зарегистрирована или удалена: {module}.{class_name}"
+
+#: src/task/account/MultiAccountConfigStore.py:49
+msgid "accounts must be a list of accounts."
+msgstr "Поле accounts должно содержать список аккаунтов."
+
+#: src/task/account/MultiAccountConfigStore.py:53
+msgid "Account configuration must be an object."
+msgstr "Настройки аккаунта должны быть объектом."
+
+#: src/task/account/MultiAccountConfigStore.py:57
+msgid ""
+"Use the login list text with all * removed as the account ID; it must not be empty or have leading"
+" or trailing spaces."
+msgstr ""
+"Скопируйте идентификатор аккаунта из списка входа и удалите все символы *. Поле не должно быть "
+"пустым или содержать пробелы по краям."
+
+#: src/task/account/MultiAccountConfigStore.py:59
+#, python-brace-format
+msgid "Duplicate account ID {account}; change it before saving."
+msgstr "Идентификатор {account} повторяется. Измените его перед сохранением."
+
+#: src/task/account/MultiAccountConfigStore.py:62
+#, python-brace-format
+msgid "Enabled state for account {account} must be a boolean."
+msgstr "Признак включения аккаунта {account} должен быть логическим значением."
+
+#: src/task/account/MultiAccountConfigStore.py:64
+#, python-brace-format
+msgid "Account {account} is missing its task field; select a task or None."
+msgstr "Для аккаунта {account} отсутствует поле задачи. Выберите задачу или «Нет»."
+
+#: src/task/account/MultiAccountConfigStore.py:70
+msgid "Task reference must contain module and class."
+msgstr "Ссылка на задачу должна содержать поля module и class."
+
+#: src/task/account/MultiAccountConfigStore.py:72
+msgid "Multi-account configuration cannot select itself or the legacy multi-account task."
+msgstr ""
+"В настройках нескольких аккаунтов нельзя выбрать саму задачу переключения аккаунтов или её прежнюю"
+" версию."
+
+#: src/task/account/MultiAccountConfigStore.py:76
+#, python-brace-format
+msgid "Task configuration for account {account} must be an object."
+msgstr "Настройки задачи для аккаунта {account} должны быть объектом."
+
+#: src/task/account/MultiAccountConfigStore.py:90
+msgid "Account run history must be an object."
+msgstr "История запусков аккаунта должна быть объектом."
+
+#: src/task/account/MultiAccountConfigStore.py:95
+msgid "Invalid account run history format."
+msgstr "Неверный формат истории запусков аккаунта."
+
+#: src/task/account/MultiAccountConfigStore.py:115
+msgid "Multi-account configuration is missing the accounts list."
+msgstr "В настройках нескольких аккаунтов отсутствует список accounts."
+
+#: src/gui/MultiAccountConfigDialog.py:10 src/gui/MultiAccountConfigTab.py:349
+#: src/gui/MultiAccountConfigTab.py:360
+msgid "Multi-account configuration"
+msgstr "Настройки нескольких аккаунтов"
+
+#: src/gui/MultiAccountConfigTab.py:360
+msgid "Configuration saved"
+msgstr "Настройки сохранены"
+
+#: src/task/MultiAccountDailyTask.py:299 src/task/MultiAccountDailyTask.py:323
+msgid "No remaining account to run; finishing multi-account daily task"
+msgstr "Все аккаунты обработаны. Ежедневные задачи завершены."
+
+# Название игры сохраняется в оригинале.
+#: config.py config.py:297
+msgid "Wuthering Waves"
+msgstr "Wuthering Waves"
+
+#: src/task/MergeEchoTask.py src/task/EnhanceEchoTask.py src/task/ChangeEchoTask.py
+#: src/task/ChangeEchoTask.py:24 src/task/EnhanceEchoTask.py:25 src/task/MergeEchoTask.py:16
+msgid "Echo Management"
+msgstr "Эхо"
+
+#: src/task/MultiAccountDailyTask.py src/task/MultiAccountConfigTask.py
+#: src/task/MultiAccountConfigTask.py:32 src/task/MultiAccountDailyTask.py:92
+msgid "Multi-account"
+msgstr "Аккаунты"
+
+#: src/task/DailyTask.py src/task/FarmEchoTask.py src/task/ForgeryTask.py src/task/GardenTask.py
+#: src/task/NightmareNestTask.py src/task/SimulationTask.py src/task/TacetTask.py
+#: src/task/CultivationTask.py:90 src/task/DailyTask.py:36 src/task/FarmEchoTask.py:29
+#: src/task/ForgeryTask.py:16 src/task/GalGameTask.py:54 src/task/GardenTask.py:21
+#: src/task/NightmareNestTask.py:37 src/task/RahaiBlocksTask.py:23 src/task/RedeemCodeTask.py:24
+#: src/task/SimulationTask.py:16 src/task/TacetTask.py:18
+msgid "Daily Activities"
+msgstr "На день"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:85
+msgid "Cultivation Resource Farm"
+msgstr "Сбор материалов развития"
+
+#: src/task/CultivationTask.py
+msgid ""
+"Farm Ascension and Skill Materials for the selected Guidebook cultivation target. Skill Materials "
+"allow 3 reward claims per week. Simplified Chinese, 16:9. Uses current Waveplates only."
+msgstr ""
+"Собирать материалы возвышения и улучшения навыков для цели из справочника Соляриса. Награды с "
+"материалами навыков можно получить трижды в неделю. Нужны упрощённый китайский и экран 16:9. "
+"Расходуются только доступные волновые пластины."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:66 src/task/CultivationTask.py:93
+#: src/task/CultivationTask.py:94
+msgid "Ascension Materials"
+msgstr "Материалы возвышения"
+
+#: src/task/CultivationTask.py:67 src/task/CultivationTask.py:93 src/task/CultivationTask.py:95
+msgid "Skill Materials"
+msgstr "Материалы улучшения навыков"
+
+#: src/task/MultiAccountDailyTask.py:25
+msgid "Per-account Configuration"
+msgstr "Отдельные настройки для каждого аккаунта"
+
+#: src/task/MultiAccountDailyTask.py:26
+msgid "Account Configuration"
+msgstr "Настройки аккаунта"
+
+#: src/task/MultiAccountDailyTask.py:104
+msgid "Configure Accounts"
+msgstr "Настроить аккаунты"
+
+#: src/gui/MultiAccountConfigDialog.py:11
+msgid "Save and Close"
+msgstr "Сохранить и закрыть"
+
+#: src/task/MultiAccountDailyTask.py:97 src/task/MultiAccountDailyTask.py:98
+msgid ""
+"Configure tasks separately for each account. When disabled, run the original multi-account daily "
+"task."
+msgstr ""
+"Настраивать задачи отдельно для каждого аккаунта. При отключении используется прежняя ежедневная "
+"задача для нескольких аккаунтов."
+
+#: src/task/MultiAccountDailyTask.py:97 src/task/MultiAccountDailyTask.py:99
+msgid "Edit account order, enabled accounts, tasks and task settings."
+msgstr ""
+"Изменить порядок аккаунтов, выбрать активные аккаунты и назначить им задачи с индивидуальными "
+"настройками."
+
+msgid "Rahai Blocks (Score Mode)"
+msgstr "Блоки Лахай-Рой (игра на очки)"
+
+msgid ""
+"Open the score board before starting. Keep the PC game in the foreground while the task plays."
+msgstr ""
+"Перед запуском откройте игровое поле режима на очки. Во время прохождения оставьте окно игры на "
+"переднем плане."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:135
+#, python-brace-format
+msgid "Combat exceeded {seconds} seconds. Stopped. Check the team and retry."
+msgstr "Бой длится больше {seconds} с. Задача остановлена. Проверьте отряд и повторите попытку."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:149 src/task/CultivationTask.py:333
+#, python-brace-format
+msgid "Failed to read {label}. Stopped. Check the game screen and retry."
+msgstr ""
+"Не удалось распознать «{label}». Задача остановлена. Проверьте экран игры и повторите попытку."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:156
+msgid "Cultivation target page did not open. Select a cultivation target in the Guidebook."
+msgstr "Страница цели развития не открылась. Выберите цель в справочнике Соляриса."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:174
+msgid "Current Waveplates"
+msgstr "Доступно волновых пластин"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:186
+msgid "Remaining Waveplates on the result screen"
+msgstr "Остаток волновых пластин на экране результатов"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:251
+#, python-brace-format
+msgid "{material} quantities"
+msgstr "Количество: {material}"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:258
+#, python-brace-format
+msgid "{material} quantities changed. Stopped. Run the task again."
+msgstr "Количество изменилось: {material}. Задача остановлена. Запустите её заново."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:263 src/task/CultivationTask.py:326
+msgid ""
+"Weekly claims left for Skill Materials not recognized. Stopped. Check the cultivation target."
+msgstr ""
+"Не удалось определить остаток еженедельных наград с материалами навыков. Задача остановлена. "
+"Проверьте цель развития."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:272
+msgid "Material details"
+msgstr "Сведения о материалах"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:277
+msgid ""
+"Material inventory does not match the cultivation page. Stopped. Check the cultivation target."
+msgstr ""
+"Количество материалов в инвентаре отличается от указанного на странице развития. Задача "
+"остановлена. Проверьте цель развития."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:285
+msgid "Met"
+msgstr "Достаточно"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:285
+#, python-brace-format
+msgid "{count} missing"
+msgstr "Не хватает: {count}"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:287
+#, python-brace-format
+msgid ", {count} weekly claims left"
+msgstr ", наград на этой неделе осталось: {count}"
+
+# Шаблон количества и состояния; состояние переводится отдельно.
+#: src/task/CultivationTask.py src/task/CultivationTask.py:288
+#, python-brace-format
+msgid "{owned}/{required}, {state}"
+msgstr "{owned}/{required}, {state}"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:290
+#, python-brace-format
+msgid "Material: {name}, owned {owned}, required {required}, {state}"
+msgstr "Материал: {name}. В наличии: {owned}, требуется: {required}, {state}."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:321
+#, python-brace-format
+msgid "{material} row is missing. Stopped. Check the cultivation target."
+msgstr "Строка материала «{material}» исчезла. Задача остановлена. Проверьте цель развития."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:344 src/task/CultivationTask.py:610
+msgid "Team page did not open. Stopped. Check the selected challenge."
+msgstr "Экран выбора отряда не открылся. Задача остановлена. Проверьте выбранное испытание."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:368
+#, python-brace-format
+msgid "Echo pickup incomplete, continuing to claim materials: {error}"
+msgstr "Не удалось закончить подбор эхо. Переходим к получению материалов: {error}"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:400
+#, python-brace-format
+msgid "Claim costs {cost} Waveplates, expected {expected}. Stopped."
+msgstr "Для награды требуется волновых пластин: {cost}, ожидалось: {expected}. Задача остановлена."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:411
+msgid "Reward chest not found. Stopped. Make sure the battle has ended."
+msgstr "Сундук с наградой не найден. Задача остановлена. Убедитесь, что бой закончился."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:416
+msgid "Claim dialog did not open. Stopped. Check the reward chest."
+msgstr "Окно получения награды не открылось. Задача остановлена. Проверьте сундук."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:420
+#, python-brace-format
+msgid "Waveplates below {cost}. Claim cancelled."
+msgstr "Недостаточно волновых пластин для награды (требуется: {cost}). Получение отменено."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:425
+msgid "Claim result not confirmed. Stopped. Check the rewards before running again."
+msgstr ""
+"Получение награды не подтверждено. Задача остановлена. Проверьте награды перед повторным запуском."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:432
+msgid "Unexpected cultivation material count. Stopped. Check the cultivation target."
+msgstr "Неожиданное количество материалов развития. Задача остановлена. Проверьте цель развития."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:436
+msgid "Rewards not recognized. Stopped. Check the reward screen."
+msgstr "Награды не распознаны. Задача остановлена. Проверьте экран результатов."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:442
+msgid "Reward material inventory"
+msgstr "Запас материалов из наград"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:447
+#, python-brace-format
+msgid "Reward slot 5 is {name}, not a target material. Stopped. Check the rewards."
+msgstr ""
+"В пятой ячейке награды «{name}» вместо целевого материала. Задача остановлена. Проверьте награды."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:453
+msgid "Unknown material in the reward inventory. Stopped. Check the rewards."
+msgstr "В списке наград неизвестный материал. Задача остановлена. Проверьте награды."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:456
+msgid "Reward inventory is lower than before the claim. Stopped. Check the materials."
+msgstr "Материалов стало меньше, чем до получения награды. Задача остановлена. Проверьте инвентарь."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:460
+msgid "Target materials did not increase after the claim. Stopped. Check the rewards."
+msgstr ""
+"После получения награды целевых материалов не прибавилось. Задача остановлена. Проверьте награды."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:469
+msgid "Result screen closed before restarting. Stopped."
+msgstr "Экран результатов закрылся до начала повторного испытания. Задача остановлена."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:478
+msgid "Leaving the challenge timed out. Return to the open world manually."
+msgstr "Время ожидания выхода из испытания истекло. Вернитесь в открытый мир вручную."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:489
+#, python-brace-format
+msgid "{material} has 0 weekly claims left, skipped"
+msgstr "На этой неделе награды за «{material}» исчерпаны. Пропускаем."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:493 src/task/CultivationTask.py:495
+#: src/task/CultivationTask.py:500 src/task/CultivationTask.py:525 src/task/CultivationTask.py:543
+#: src/task/CultivationTask.py:547 src/task/CultivationTask.py:550 src/task/CultivationTask.py:562
+#: src/task/CultivationTask.py:641 src/task/CultivationTask.py:650 src/task/CultivationTask.py:663
+#: src/task/CultivationTask.py:668 src/task/CultivationTask.py:688 src/task/CultivationTask.py:704
+msgid "Stop Reason"
+msgstr "Причина остановки"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:493 src/task/CultivationTask.py:543
+#: src/task/CultivationTask.py:663
+msgid "Cultivation materials meet the target"
+msgstr "Материалов для цели развития достаточно."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:327 src/task/CultivationTask.py:495
+#: src/task/CultivationTask.py:562
+msgid "Skill Materials have 0 weekly claims left"
+msgstr "Еженедельные награды с материалами улучшения навыков исчерпаны."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:500 src/task/CultivationTask.py:550
+msgid "Waveplate budget from the task start is used up"
+msgstr "Запас волновых пластин, доступный на момент запуска, израсходован."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:525 src/task/CultivationTask.py:547
+#: src/task/CultivationTask.py:641 src/task/CultivationTask.py:668
+#, python-brace-format
+msgid "Waveplates below {cost}"
+msgstr "Доступно меньше {cost} волновых пластин."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:688
+msgid "No material row enabled"
+msgstr "Не выбрано ни одной строки материалов."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:509
+#, python-brace-format
+msgid "Challenge not completed, attempt {attempt}: {error}"
+msgstr "Испытание не пройдено. Попытка {attempt}: {error}"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:513
+msgid "Challenge failed 2 times in a row. Stopped. Check the team."
+msgstr "Испытание не пройдено два раза подряд. Задача остановлена. Проверьте отряд."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:522
+msgid "Cultivation target or inventory changed after a failed challenge. Stopped."
+msgstr ""
+"После неудачного испытания изменилась цель развития или количество материалов. Задача остановлена."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:534
+msgid "Remaining Waveplates after the claim not confirmed. Stopped. Check the rewards."
+msgstr ""
+"Не удалось подтвердить остаток волновых пластин после получения награды. Задача остановлена. "
+"Проверьте награды."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:554
+#, python-brace-format
+msgid "{material} weekly claims used up, row finished"
+msgstr "Еженедельные награды за «{material}» исчерпаны. Строка обработана."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:685
+msgid "This task supports Simplified Chinese and 16:9 only. Adjust and retry."
+msgstr ""
+"Для этой задачи нужны упрощённый китайский и соотношение сторон 16:9. Измените настройки и "
+"попробуйте снова."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:711
+#, python-brace-format
+msgid "Failed to return to the open world. Exit manually: {error}"
+msgstr "Не удалось вернуться в открытый мир. Выйдите вручную: {error}"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:69
+msgid "Echo Set Tacet Suppression"
+msgstr "Зона безмолвия для набора эхо"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:70
+msgid "Echo Set Nightmare Nest"
+msgstr "Гнездо кошмаров для набора эхо"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:100 src/task/CultivationTask.py:99
+msgid "Spend Waveplates on the echo set Tacet Suppression once no material row needs them."
+msgstr ""
+"Тратить оставшиеся волновые пластины на набор эхо в зоне безмолвия, когда они больше не нужны для "
+"материалов."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:101 src/task/CultivationTask.py:99
+msgid "Clear the echo set Nightmare Nest. Costs no Waveplates."
+msgstr "Зачистить гнездо кошмаров для получения набора эхо. Волновые пластины не расходуются."
+
+#: src/task/CultivationTask.py src/task/DailyTask.py:27
+msgid "Cultivation Target"
+msgstr "Цель развития"
+
+#: src/task/CultivationTask.py src/task/DailyTask.py:49 src/task/DailyTask.py:52
+msgid ""
+"Cultivation Target follows the Guidebook cultivation target and the Cultivation Resource Farm task"
+" settings (Simplified Chinese, 16:9)."
+msgstr ""
+"Использовать цель развития из справочника Соляриса и настройки задачи «Сбор материалов развития». "
+"Нужны упрощённый китайский и экран 16:9."
+
+#: src/task/CultivationTask.py src/task/DailyTask.py:131
+msgid "CultivationTask Failed"
+msgstr "Не удалось собрать материалы развития."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:607
+msgid "Echo set row disappeared. Stopped. Check the cultivation target."
+msgstr "Строка набора эхо исчезла. Задача остановлена. Проверьте цель развития."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:621
+#, python-brace-format
+msgid "Farm echo set Nightmare Nest {name} ({defeated}/{total})"
+msgstr "Сбор набора эхо в гнезде кошмаров «{name}» ({defeated}/{total})"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:644
+#, python-brace-format
+msgid "Farm echo set Tacet Suppression {name}"
+msgstr "Сбор набора эхо в зоне безмолвия «{name}»"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:86
+msgid ""
+"Farm the selected Guidebook cultivation target: Ascension and Skill Materials first, then the echo"
+" set Tacet Suppression with the remaining Waveplates. The echo set Nightmare Nest is always "
+"farmed. Simplified Chinese, 16:9."
+msgstr ""
+"Сначала собрать материалы возвышения и улучшения навыков для цели из справочника Соляриса. Затем "
+"потратить оставшиеся волновые пластины на набор эхо в зоне безмолвия. Гнездо кошмаров зачищается в"
+" любом случае. Нужны упрощённый китайский и экран 16:9."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:630
+msgid "Nightmare Nest"
+msgstr "Гнездо кошмаров"
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:240
+msgid "No Resonator material rows on the cultivation page"
+msgstr "На странице развития нет строк с материалами резонатора."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:615
+msgid "No echo set Nightmare Nest on the cultivation page"
+msgstr "На странице развития нет гнезда кошмаров для набора эхо."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:637
+msgid "No echo set Tacet Suppression on the cultivation page"
+msgstr "На странице развития нет зоны безмолвия для набора эхо."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:650
+msgid "Waveplates used on echo set Tacet Suppression"
+msgstr "Волновые пластины потрачены на набор эхо в зоне безмолвия."
+
+#: src/task/CultivationTask.py src/task/CultivationTask.py:618
+#, python-brace-format
+msgid "{name} already cleared ({defeated}/{total})"
+msgstr "Уже зачищено: {name} ({defeated}/{total})"
+
+#: src/task/BaseWWTask.py:763
+msgid "Timed out on the game login screen."
+msgstr "Время ожидания входа в игру истекло."
+
+#: src/task/DailyTask.py:26
+msgid "Use Echo Box for Daily Echo"
+msgstr "Получать ежедневное эхо из контейнера"
+
+#: src/task/DailyTask.py:49 src/task/DailyTask.py:56
+msgid "When needed, use an Echo box from the Bag to obtain an Echo and complete daily activities."
+msgstr ""
+"При необходимости открыть контейнер с эхо в рюкзаке, чтобы получить эхо и выполнить ежедневные "
+"задания."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:51
+msgid "Echo box skipped: unsupported game language."
+msgstr "Контейнер с эхо пропущен: язык игры не поддерживается."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:54
+msgid "Looking for an Echo box on the current page"
+msgstr "Ищем контейнер с эхо на текущей странице."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:62
+msgid "No Echo boxes found on the current page."
+msgstr "На текущей странице контейнеров с эхо нет."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:77
+msgid "Used one Echo box and verified its consumption."
+msgstr "Использован один контейнер с эхо. Расход подтверждён."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:82
+msgid "Opening the Bag and locating the Special tab"
+msgstr "Открываем рюкзак и ищем раздел «Особое»."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:101
+msgid "Scrolling the Bag category sidebar"
+msgstr "Прокручиваем категории рюкзака."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:110
+msgid "Could not find the Special tab in the Bag."
+msgstr "Раздел «Особое» в рюкзаке не найден."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:182
+msgid "Reading the item name and quantity"
+msgstr "Распознаём название и количество предметов."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:213 src/task/EchoBoxMixin.py:214
+#: src/task/EchoBoxMixin.py:246 src/task/EchoBoxMixin.py:247 src/task/EchoBoxMixin.py:261
+#: src/task/EchoBoxMixin.py:262
+msgid "Echo box result is uncertain. Check the Bag before running again; no retry was sent."
+msgstr ""
+"Не удалось подтвердить открытие контейнера с эхо. Повторной попытки не было. Проверьте рюкзак "
+"перед следующим запуском."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:215
+msgid "Could not reliably read the item name and quantity. No box was used."
+msgstr "Не удалось надёжно распознать название и количество предметов. Контейнер не использован."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:225
+msgid "Could not uniquely locate an Echo box button."
+msgstr "Не удалось однозначно определить кнопку контейнера с эхо."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:230
+msgid "Using one Echo box"
+msgstr "Используем один контейнер с эхо."
+
+#: src/task/EchoBoxMixin.py src/task/EchoBoxMixin.py:138
+msgid "Keep the game in the foreground while scrolling the Bag categories."
+msgstr "Пока прокручиваются категории рюкзака, оставьте окно игры на переднем плане."
+
+#: src/task/DailyTask.py src/task/DailyTask.py:188
+msgid "Checking daily activity after claiming rewards"
+msgstr "Проверяем очки активности после получения наград."
+
+#: src/task/DailyTask.py src/task/DailyTask.py:192
+msgid "Could not read daily activity. No Echo box was used."
+msgstr "Не удалось распознать очки активности. Контейнер с эхо не использован."
+
+#: src/task/DailyTask.py src/task/DailyTask.py:197
+msgid "Claiming daily rewards after using one Echo box"
+msgstr "Получаем ежедневные награды после открытия контейнера с эхо."
+
+#: src/task/DailyTask.py src/task/DailyTask.py:203
+#, python-brace-format
+msgid "Echo box daily completion failed; continuing daily tasks: {error}"
+msgstr "Не удалось завершить шаг с контейнером эхо. Продолжаем ежедневные задачи: {error}"
+
+#: src/task/DailyTask.py src/task/DailyTask.py:214
+#, python-brace-format
+msgid "Could not return to the open world after the Echo box step: {error}"
+msgstr "Не удалось вернуться в открытый мир после шага с контейнером эхо: {error}"
+
+#: src/task/DailyTask.py src/task/DailyTask.py:107
+msgid "Cultivation Target requires Simplified Chinese; farming Tacet Suppression instead."
+msgstr "Для цели развития нужен упрощённый китайский. Переходим к зачистке зоны безмолвия."
+
+#: src/task/RedeemCodeTask.py:22
+msgid "🎁 4.0 Livestream Code Redemption"
+msgstr "🎁 Промокоды с трансляции версии 4.0"
+
+#: src/task/RedeemCodeTask.py:26
+msgid ""
+"Redeem the 4.0 livestream codes NEWFEDERATION, CHAPTEROFTHEYEAR and MECHREADY and claim the mail "
+"rewards. The Daily Task also runs this once per account until the codes expire."
+msgstr ""
+"Активировать промокоды NEWFEDERATION, CHAPTEROFTHEYEAR и MECHREADY с трансляции версии 4.0 и "
+"забрать награды на почте. Пока коды действуют, ежедневная задача выполняет этот шаг один раз для "
+"каждого аккаунта."
+
+#: src/task/RedeemCodeTask.py:48
+msgid "Code redemption failed"
+msgstr "Не удалось активировать промокод."
+
+#: src/task/RedeemCodeTask.py:70
+msgid "Redemption codes have expired"
+msgstr "Срок действия промокодов истёк."
+
+#: src/task/RedeemCodeTask.py:82
+#, python-brace-format
+msgid "Redeem codes: {results}"
+msgstr "Результат активации промокодов: {results}"
+
+#: src/task/RedeemCodeTask.py:127
+msgid "Redemption code dialog did not open"
+msgstr "Окно активации промокода не открылось."
+
+#: config.py:160 src/cloud_compat.py:17
+msgid "Cloud Game"
+msgstr "Облачная игра"
+
+#: config.py:162 config.py:171 src/cloud_compat.py:21
+msgid "Compat Mode"
+msgstr "Режим совместимости"
+
+#: config.py:163 config.py:165 config.py:172 src/cloud_compat.py:30
+msgid "Screen Resolution"
+msgstr "Разрешение экрана"
+
+#: config.py:171
+msgid ""
+"Limit cloud ESC presses to 5 per 10 seconds and 3 per 15 seconds while returning to the main "
+"screen."
+msgstr ""
+"В облачной игре допускается до 5 нажатий ESC за 10 секунд, а при возврате на основной экран — до 3"
+" за 15 секунд."
+
+#: config.py:172
+msgid "Browser viewport size. Restart OK-WW to apply."
+msgstr "Размер видимой области браузера. Перезапустите OK-WW, чтобы применить изменения."
+
+#: src/task/BaseWWTask.py:742
+msgid "Cloud ESC rate limit reached. Waiting before retrying."
+msgstr "Достигнут лимит нажатий ESC в облачной игре. Повторим после паузы."
+
+#: src/task/NightmareNestTask.py:185
+msgid "Nightmare Nest retry limit reached. Skipping this nest for this run."
+msgstr "Достигнут предел попыток. До следующего запуска это гнездо кошмаров будет пропущено."
+
+#: config.py:161 config.py:170 src/cloud_compat.py:26
+msgid "Enable Cloud Game"
+msgstr "Включить облачную игру"
+
+#: config.py:170
+msgid "Turn off to remove the browser from the device list. Restart OK-WW to apply."
+msgstr ""
+"Отключите, чтобы скрыть браузер из списка устройств. Перезапустите OK-WW, чтобы применить "
+"изменения."
+
+#: src/task/EnhanceEchoTask.py:167 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:38
+#: src/task/EnhanceEchoTask.py:47 src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:51
+msgid "Alternate Substats"
+msgstr "Альтернативные дополнительные характеристики"
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:51
+msgid "Optional second group. Either group must meet the same rules on its own."
+msgstr ""
+"Необязательная вторая группа характеристик. Группы проверяются отдельно: эхо сохраняется, если "
+"любая из них полностью соответствует условиям."
+
+#: src/task/CultivationTask.py:338
+msgid "The map opened instead of the challenge. Check the cultivation target."
+msgstr "Вместо испытания открылась карта. Проверьте цель развития."
+
+#: src/task/DailyTask.py:329
+msgid "Battle Pass page not detected. Skipping rewards."
+msgstr "Экран боевого пропуска не найден. Пропускаем получение наград."
+
+#: src/task/DailyTask.py:178
+msgid "Daily tasks finished. Battle Pass rewards skipped because the page was not detected."
+msgstr "Ежедневные задачи завершены. Награды боевого пропуска пропущены: его экран не найден."
+
+#: src/task/FarmEchoTask.py:275
+msgid "Could not verify the Rechallenge button. Stopped."
+msgstr "Не удалось подтвердить наличие кнопки «Повторить испытание». Задача остановлена."
+
+#: src/task/FarmEchoTask.py:280
+msgid "Rechallenge did not finish loading. Stopped."
+msgstr "Повторное испытание не загрузилось вовремя. Задача остановлена."
+
+msgid "Default"
+msgstr "По умолчанию"
+
+# Образец текста игры для OCR. Сохранён дословно.
+#: src/task/AutoPickTask.py:19 src/task/AutoPickTask.py:21
+msgid "吸收"
+msgstr "吸收"
+
+# Образец текста игры для OCR. Сохранён дословно.
+#: src/task/AutoPickTask.py:19 src/task/AutoPickTask.py:22
+msgid "开始合成"
+msgstr "开始合成"
+
+# Образец текста игры для OCR. Сохранён дословно.
+#: src/task/AutoPickTask.py:19 src/task/AutoPickTask.py:22 src/task/GalGameTask.py:376
+msgid "领取奖励"
+msgstr "领取奖励"
+
+# Образец текста игры для OCR. Сохранён дословно.
+#: src/task/AutoPickTask.py:19 src/task/AutoPickTask.py:22
+msgid "合成台"
+msgstr "合成台"
+
+msgid "批量修改声骸主属性(仅支持简中游戏语言)"
+msgstr "Массовая смена основной характеристики эхо (язык игры — упрощённый китайский)"
+
+#: src/task/ChangeEchoTask.py:32 src/task/ChangeEchoTask.py:33 src/task/ChangeEchoTask.py:35
+#: src/task/ChangeEchoTask.py:74
+msgid "目标属性"
+msgstr "Целевая характеристика"
+
+#: src/task/ChangeEchoTask.py:32 src/task/ChangeEchoTask.py:33 src/task/ChangeEchoTask.py:36
+#: src/task/EnhanceEchoTask.py:209 src/task/EnhanceEchoTask.py:210 src/task/EnhanceEchoTask.py:43
+msgid "攻击"
+msgstr "Атака"
+
+msgid "批量强化声骸(游戏与okww语言必须为简体/繁体中文)"
+msgstr "Массовое усиление эхо (язык игры и OK-WW — упрощённый или традиционный китайский)"
+
+#: src/task/EnhanceEchoTask.py:269 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:31
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:52
+msgid "必须有双爆"
+msgstr "Требовать обе критические характеристики"
+
+#: src/task/EnhanceEchoTask.py:232 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:32
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:53
+msgid "双爆出现之前必须全有效词条"
+msgstr "До появления критических характеристик все характеристики должны быть подходящими"
+
+#: src/task/EnhanceEchoTask.py:278 src/task/EnhanceEchoTask.py:280 src/task/EnhanceEchoTask.py:30
+#: src/task/EnhanceEchoTask.py:33 src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:54
+msgid "双爆总计>="
+msgstr "Суммарная оценка критических характеристик >="
+
+#: src/task/EnhanceEchoTask.py:249 src/task/EnhanceEchoTask.py:251 src/task/EnhanceEchoTask.py:258
+#: src/task/EnhanceEchoTask.py:260 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:34
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:55
+msgid "首条双爆>="
+msgstr "Оценка первой критической характеристики >="
+
+#: src/task/EnhanceEchoTask.py:288 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:35
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:56
+msgid "有效词条>="
+msgstr "Количество подходящих характеристик >="
+
+#: src/task/EnhanceEchoTask.py:263 src/task/EnhanceEchoTask.py:282 src/task/EnhanceEchoTask.py:30
+#: src/task/EnhanceEchoTask.py:36 src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:57
+msgid "第一条必须为有效词条"
+msgstr "Первая дополнительная характеристика должна быть подходящей"
+
+#: src/task/EnhanceEchoTask.py:180 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:37
+#: src/task/EnhanceEchoTask.py:41 src/task/EnhanceEchoTask.py:48 src/task/EnhanceEchoTask.py:50
+#: src/task/EnhanceEchoTask.py:58
+msgid "有效词条"
+msgstr "Подходящие характеристики"
+
+#: src/task/ChangeEchoTask.py:36 src/task/EnhanceEchoTask.py:207 src/task/EnhanceEchoTask.py:208
+#: src/task/EnhanceEchoTask.py:229 src/task/EnhanceEchoTask.py:232 src/task/EnhanceEchoTask.py:244
+#: src/task/EnhanceEchoTask.py:247 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:37
+#: src/task/EnhanceEchoTask.py:42
+msgid "暴击"
+msgstr "Шанс критического удара"
+
+#: src/task/ChangeEchoTask.py:36 src/task/EnhanceEchoTask.py:205 src/task/EnhanceEchoTask.py:206
+#: src/task/EnhanceEchoTask.py:229 src/task/EnhanceEchoTask.py:232 src/task/EnhanceEchoTask.py:253
+#: src/task/EnhanceEchoTask.py:256 src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:37
+#: src/task/EnhanceEchoTask.py:42 src/task/FiveToOneTask.py:28
+msgid "暴击伤害"
+msgstr "Критический урон"
+
+#: src/task/EnhanceEchoTask.py:30 src/task/EnhanceEchoTask.py:37 src/task/EnhanceEchoTask.py:42
+msgid "攻击百分比"
+msgstr "Атака в процентах"
+
+msgid "生命"
+msgstr "Здоровье"
+
+msgid "防御"
+msgstr "Защита"
+
+msgid "生命百分比"
+msgstr "Здоровье в процентах"
+
+msgid "防御百分比"
+msgstr "Защита в процентах"
+
+msgid "共鸣效率"
+msgstr "Восстановление энергии"
+
+msgid "普攻伤害加成"
+msgstr "Бонус урона обычной атаки"
+
+msgid "重击伤害加成"
+msgstr "Бонус урона тяжёлой атаки"
+
+msgid "共鸣解放伤害加成"
+msgstr "Бонус урона высвобождения резонанса"
+
+msgid "共鸣技能伤害加成"
+msgstr "Бонус урона навыка резонанса"
+
+msgid "冷凝伤害加成"
+msgstr "Бонус урона Гласио"
+
+msgid "热熔伤害加成"
+msgstr "Бонус урона Фьюжн"
+
+msgid "导电伤害加成"
+msgstr "Бонус урона Электро"
+
+msgid "气动伤害加成"
+msgstr "Бонус урона Аэро"
+
+msgid "衍射伤害加成"
+msgstr "Бонус урона Спектро"
+
+msgid "湮灭伤害加成"
+msgstr "Бонус урона Хавок"
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:52
+msgid "如果开启，声骸最终必须同时拥有暴击和暴击伤害。如果剩余孔位不足以凑齐双爆，则丢弃"
+msgstr ""
+"Эхо должно получить и шанс критического удара, и критический урон. Если оставшихся ячеек для этого"
+" недостаточно, эхо помечается на выброс."
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:53
+msgid "开启后，在暴击或暴击伤害词条出现之前，前面的所有词条必须都在有效词条列表中"
+msgstr ""
+"Все характеристики, появившиеся раньше первой из двух критических, должны входить в список "
+"подходящих."
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:54
+msgid "当声骸同时存在暴击和爆伤时，需要满足 暴击 + (爆伤/2) >= 此数值"
+msgstr ""
+"Когда есть обе критические характеристики, сумма «шанс критического удара + критический урон / 2» "
+"должна быть не меньше заданного значения."
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:55
+msgid "仅检查第一条出现的暴击或暴击伤害是否满足条件, 爆伤/2"
+msgstr ""
+"Проверяется только первая выпавшая критическая характеристика. Для критического урона берётся "
+"половина значения."
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:56
+msgid "声骸满级时需达到的有效词条数量，若剩余孔位无法凑齐该数量，则停止强化并丢弃"
+msgstr ""
+"Сколько подходящих характеристик нужно на максимальном уровне эхо. Если свободных ячеек "
+"недостаточно, усиление прекратится и эхо будет помечено на выброс."
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:57
+msgid "如果开启，第一个副词条必须在有效词条列表中且符合数值要求，否则直接丢弃"
+msgstr ""
+"Первая дополнительная характеристика должна входить в список подходящих и достигать заданного "
+"значения. Иначе эхо сразу помечается на выброс."
+
+#: src/task/EnhanceEchoTask.py:50 src/task/EnhanceEchoTask.py:58
+msgid "定义哪些属性被视为有效"
+msgstr "Характеристики, которые считаются подходящими."
+
+msgid "数据坞五合一"
+msgstr "Банк данных: пять эхо в одно"
+
+#: src/task/GalGameTask.py:52
+msgid "3.8 GalGame"
+msgstr "3.8: Второй Солярис — безымянный сон"
+
+#: src/task/RahaiBlocksTask.py:21
+msgid "3.8 拉海洛方块·逆转"
+msgstr "3.8: Блоки Лахай-Рой — переворот"
+
+#: src/task/MultiAccountDailyTask.py:252
+#, python-brace-format
+msgid "Click target account: {name} at box ({x},{y}) {w}x{h}"
+msgstr "Выбираем аккаунт {name}: область ({x},{y}), размер {w}x{h}."
+
+#: src/task/BaseWWTask.py:800
+msgid "Cloud game disconnected, re-entering the game"
+msgstr "Соединение с облачной игрой потеряно. Выполняем повторный вход."
+
+#: src/task/DiagnosisTask.py:54
+msgid "Concerto"
+msgstr "Энергия концерта"
+
+#: src/task/MultiAccountDailyTask.py:168
+msgid "Dismissing continue prompt before switching account"
+msgstr "Закрываем предложение продолжить игру перед сменой аккаунта."
+
+#: src/task/DiagnosisTask.py:52
+msgid "Echo CD"
+msgstr "Перезарядка умения эхо"
+
+#: src/task/BaseCombatTask.py:398
+msgid "Failed"
+msgstr "Не удалось"
+
+#: src/task/MultiAccountDailyTask.py:204
+msgid "Failed to confirm logout"
+msgstr "Не удалось подтвердить выход из аккаунта."
+
+#: src/task/MultiAccountDailyTask.py:192
+msgid "Failed to open ESC menu"
+msgstr "Не удалось открыть меню Esc."
+
+#: src/gui/MultiAccountConfigTab.py:270
+msgid "Info"
+msgstr "Параметр"
+
+#: src/task/MultiAccountDailyTask.py:280
+#, python-brace-format
+msgid "Keyboard selecting account {name} at index {idx}/{total}"
+msgstr "Выбираем аккаунт {name} с клавиатуры: позиция {idx} из {total}."
+
+#: src/task/DiagnosisTask.py:53
+msgid "Liberation CD"
+msgstr "Перезарядка высвобождения резонанса"
+
+#: src/task/MultiAccountDailyTask.py:277
+msgid "No pending account found for keyboard selection"
+msgstr "В списке нет аккаунта, ожидающего выбора с клавиатуры."
+
+#: src/task/DiagnosisTask.py:51
+msgid "Resonance CD"
+msgstr "Перезарядка навыка резонанса"
+
+#: src/task/BaseCombatTask.py:395 src/task/BaseCombatTask.py:398
+msgid "Revive"
+msgstr "Воскрешение"
+
+#: src/gui/MultiAccountConfigTab.py:395
+msgid "Running"
+msgstr "Выполняется"
+
+#: src/task/SimulationTask.py:51
+msgid "Target Simulation Challenge"
+msgstr "Выбранное симуляционное испытание"
+
+#: src/task/ForgeryTask.py:66
+msgid "Teleport to Forgery Challenge"
+msgstr "Перемещение к испытанию синтеза"
+
+#: src/task/TacetTask.py:154
+msgid "Teleport to Tacet Suppression"
+msgstr "Перемещение в зону безмолвия"
+
+#: src/gui/MultiAccountConfigTab.py:397
+msgid "Time Elapsed"
+msgstr "Прошло времени"
+
+#: src/gui/MultiAccountConfigTab.py:270
+msgid "Value"
+msgstr "Значение"
+
+#: src/task/DailyTask.py:382
+msgid "claim daily"
+msgstr "Получение ежедневных наград"
+
+#: src/task/BaseWWTask.py:1071
+msgid "claim mail"
+msgstr "Получение наград на почте"
+
+#: src/task/DailyTask.py:345
+msgid "current daily progress"
+msgstr "Текущие очки активности"
+
+#: src/task/RedeemCodeTask.py:68
+msgid "redeem codes"
+msgstr "Активация промокодов"
+
+#: src/task/DailyTask.py:353 src/task/DailyTask.py:377
+msgid "total daily points"
+msgstr "Всего очков активности"
+
+#: src/task/CultivationTask.py:718
+msgid "used stamina"
+msgstr "Израсходовано волновых пластин"
+
+#: src/task/EnhanceEchoTask.py:267
+msgid "不符合条件属性"
+msgstr "Количество неподходящих характеристик"
+
+#: src/task/GalGameTask.py:53
+msgid "从「第二索拉：未名之梦」活动页开始，推进学期并领取可用活动奖励。仅支持简体中文。"
+msgstr ""
+"Начните на странице события «Второй Солярис: безымянный сон». Задача проходит семестр и собирает "
+"доступные награды. Поддерживается только упрощённый китайский."
+
+#: src/task/RahaiBlocksTask.py:22
+msgid "从活动关卡列表开始，挑战所有已解锁且未通关的关卡。请保持简体中文 PC 客户端在前台。"
+msgstr ""
+"Откройте список этапов события. Задача проходит все открытые этапы, которые вы ещё не завершили. "
+"Оставьте окно ПК-клиента с упрощённым китайским языком на переднем плане."
+
+#: src/task/EnhanceEchoTask.py:147
+msgid "值"
+msgstr "Значение"
+
+#: src/task/MultiAccountConfigTask.py:110
+msgid "全部完成"
+msgstr "Все задачи завершены"
+
+#: src/task/MultiAccountConfigTask.py:63
+msgid "全部配置账号"
+msgstr "Аккаунты в настройках"
+
+#: src/task/EnhanceEchoTask.py:80
+msgid "失败声骸数量"
+msgstr "Эхо, не прошедшие отбор"
+
+#: src/task/GalGameTask.py:418
+msgid "奖励进度"
+msgstr "Получение наград"
+
+#: src/task/EnhanceEchoTask.py:146
+msgid "属性"
+msgstr "Характеристика"
+
+#: src/gui/MultiAccountConfigTab.py:211 src/task/MultiAccountConfigTask.py:112
+msgid "已停止"
+msgstr "Остановлено"
+
+#: src/task/MultiAccountConfigTask.py:109 src/task/MultiAccountConfigTask.py:75
+msgid "已完成"
+msgstr "Завершено"
+
+#: src/task/MultiAccountConfigTask.py:88
+msgid "当前账号"
+msgstr "Текущий аккаунт"
+
+#: src/task/ChangeEchoTask.py:49 src/task/EnhanceEchoTask.py:79
+msgid "成功声骸数量"
+msgstr "Эхо, прошедшие отбор"
+
+#: src/task/MultiAccountConfigTask.py:74
+msgid "执行中"
+msgstr "Выполняется"
+
+#: src/gui/MultiAccountConfigTab.py:147 src/task/MultiAccountConfigTask.py:89
+msgid "执行任务"
+msgstr "Назначенная задача"
+
+#: src/task/MultiAccountConfigTask.py:115
+msgid "执行失败"
+msgstr "Ошибка выполнения"
+
+#: src/gui/MultiAccountConfigTab.py:136 src/gui/MultiAccountConfigTab.py:95
+msgid "无"
+msgstr "Нет"
+
+#: src/task/MultiAccountConfigTask.py:65
+msgid "没有启用的账号"
+msgstr "Нет включённых аккаунтов"
+
+#: src/task/MultiAccountConfigTask.py:110 src/task/MultiAccountConfigTask.py:112
+#: src/task/MultiAccountConfigTask.py:115 src/task/MultiAccountConfigTask.py:65
+#: src/task/MultiAccountConfigTask.py:74
+msgid "状态"
+msgstr "Состояние"
+
+msgid "云游戏(需要Win11并安装Chrome或Edge)"
+msgstr "Облачная игра (требуются Windows 11 и Chrome или Edge)"
+
+msgid ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>本软件是免费开源的。</strong> 如果你被收费，请立即退款。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>本软件仅供个人使用，用于学习Python编程、计算机视觉、UI自动化等。</strong> 请勿将其用于任何营利性或商业用途。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>使用本软件可能会导致账号被封。</strong> 请在了解风险后再使用。\n"
+"    </p>\n"
+msgstr ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>Это бесплатная программа с открытым исходным кодом.</strong> Если с вас взяли плату, сразу запросите возврат денег.\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>Программа предназначена для личного использования и изучения Python, компьютерного зрения и автоматизации интерфейсов.</strong> Не используйте её для получения прибыли или в коммерческих целях.\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>Использование программы может привести к блокировке аккаунта.</strong> Перед использованием ознакомьтесь с риском.\n"
+"    </p>\n"
+
+msgid "新账号"
+msgstr "Новый аккаунт"
+
+msgid "未运行"
+msgstr "Ещё не запускалась"
+
+msgid "启用 / 停用"
+msgstr "Включить / отключить"
+
+msgid "去掉所有 *，例如 1231234 或 Ab12@outlook.com"
+msgstr "Без * — 1231234 или Ab12@outlook.com"
+
+msgid "账号标识"
+msgstr "Идентификатор аккаунта"
+
+#, python-brace-format
+msgid "任务不可用：{task_class}，请重新选择"
+msgstr "Задача {task_class} недоступна. Выберите задачу заново."
+
+msgid "选择一次性任务；“无”仅测试切号。"
+msgstr "Выберите разовую задачу. «Нет» проверяет только переключение аккаунта."
+
+msgid "删除账号"
+msgstr "Удалить аккаунт"
+
+msgid "该账号尚无运行记录"
+msgstr "Для этого аккаунта ещё нет записей о запуске"
+
+msgid "时间未知"
+msgstr "Время неизвестно"
+
+msgid "失败"
+msgstr "Ошибка"
+
+msgid "成功"
+msgstr "Успешно"
+
+msgid "未知"
+msgstr "Неизвестно"
+
+#, python-brace-format
+msgid ""
+"上次运行：{label}\n"
+"结束时间：{stamp}\n"
+"{message}"
+msgstr ""
+"Последний запуск: {label}\n"
+"Время завершения: {stamp}\n"
+"{message}"
+
+msgid "任务不可用，请重新选择"
+msgstr "Задача недоступна. Выберите задачу заново."
+
+msgid "多账号配置"
+msgstr "Настройки нескольких аккаунтов"
+
+msgid "开始执行"
+msgstr "Запустить"
+
+msgid "停止执行"
+msgstr "Остановить"
+
+msgid "按卡片顺序执行。配置独立保存，任务失败时停止后续账号。"
+msgstr "Аккаунты обрабатываются в порядке карточек. Настройки сохраняются отдельно. При ошибке задачи выполнение останавливается."
+
+msgid "账号统一删除所有 * 后完整匹配，保留大小写。例如 Ab****12@outlook.com 填 Ab12@outlook.com；159****1234 填 1591234。"
+msgstr "Удалите все * из идентификатора аккаунта. Остальные символы должны совпадать с учётом регистра. Для Ab****12@outlook.com введите Ab12@outlook.com, для 159****1234 — 1591234."
+
+msgid "运行状态 / 日志"
+msgstr "Состояние и журнал"
+
+msgid "新增账号"
+msgstr "Добавить аккаунт"
+
+msgid "保存配置"
+msgstr "Сохранить настройки"
+
+msgid "请先新增并启用至少一个账号。"
+msgstr "Сначала добавьте и включите хотя бы один аккаунт."
+
+#, python-brace-format
+msgid "wait main esc={esc}"
+msgstr "Ожидание основного экрана (Esc: {esc})"
+
+#, python-brace-format
+msgid "in main esc={esc}"
+msgstr "На основном экране (Esc: {esc})"
+
+#, python-brace-format
+msgid "无法打开{title}。"
+msgstr "Не удалось открыть «{title}»."
+
+#, python-brace-format
+msgid "无法确认{title}的领取状态。"
+msgstr "Не удалось проверить получение награды в разделе «{title}»."
+
+msgid "领取奖励后无法返回活动菜单。"
+msgstr "После получения награды не удалось вернуться в меню события."
+
+msgid "无法读取日程中的疲劳度预览。"
+msgstr "Не удалось прочитать прогноз усталости в расписании."
+
+msgid "找不到可加入日程的课程。"
+msgstr "Не найдено занятий, которые можно добавить в расписание."
+
+msgid "无法关闭学院手册。"
+msgstr "Не удалось закрыть справочник академии."
+
+#, python-brace-format
+msgid "无法进入活动旅程，奖励进度 {claim_log}"
+msgstr "Не удалось начать путешествие события. Получение наград: {claim_log}"
+
+msgid "请先打开「第二索拉：未名之梦」活动首页或当前旅程。"
+msgstr "Откройте главную страницу события «Второй Солярис: безымянный сон» или текущее путешествие."
+
+#, python-brace-format
+msgid "旅程已返回活动首页，奖励进度 {claim_log}"
+msgstr "Игра вернулась на главную страницу события. Получение наград: {claim_log}"
+
+#, python-brace-format
+msgid "活动界面重复出现：{signature}"
+msgstr "Экран события повторяется: {signature}"
+
+#, python-brace-format
+msgid "无法识别下一步：{signature}"
+msgstr "Не удалось определить следующий шаг: {signature}"
+
+msgid "超过学期操作次数上限。"
+msgstr "Достигнут предел действий за семестр."
+
+msgid "请将鸣潮窗口保持在前台。"
+msgstr "Оставьте окно Wuthering Waves на переднем плане."
+
+msgid "滑动后无法识别拉海洛方块关卡列表。"
+msgstr "После прокрутки не удалось распознать список этапов «Блоки Лахай-Рой»."
+
+msgid "无法定位到拉海洛方块关卡列表起点。"
+msgstr "Не удалось найти начало списка этапов «Блоки Лахай-Рой»."
+
+msgid "挑战结束后无法返回关卡列表。"
+msgstr "После испытания не удалось вернуться к списку этапов."
+
+msgid "无法确认退出挑战界面。"
+msgstr "Не удалось подтвердить выход из испытания."
+
+msgid "退出挑战后无法返回关卡详情。"
+msgstr "После выхода из испытания не удалось вернуться к описанию этапа."
+
+#, python-brace-format
+msgid "无法打开关卡「{title.name}」。"
+msgstr "Не удалось открыть этап «{title.name}»."
+
+#, python-brace-format
+msgid "无法选择{difficulty}难度。"
+msgstr "Не удалось выбрать сложность «{difficulty}»."
+
+msgid "无法识别关卡目标。"
+msgstr "Не удалось распознать цель этапа."
+
+msgid "无法识别开始挑战按钮。"
+msgstr "Не удалось распознать кнопку начала испытания."
+
+msgid "开始挑战按钮未响应。"
+msgstr "Кнопка начала испытания не реагирует."
+
+msgid "无法识别棋盘。"
+msgstr "Не удалось распознать игровое поле."
+
+msgid "领取奖励后无法识别关卡详情。"
+msgstr "После получения награды не удалось распознать экран этапа."
+
+msgid "拉海洛方块需要 16:9 的 Windows PC 客户端。"
+msgstr "Для «Блоков Лахай-Рой» требуется ПК-клиент Windows с соотношением сторон 16:9."
+
+msgid "请先打开简体中文的「拉海洛方块·逆转」活动关卡列表。"
+msgstr "Откройте список этапов события «Блоки Лахай-Рой — переворот» в игре на упрощённом китайском."
+
+msgid "请将鸣潮窗口切到前台后再次启动任务。"
+msgstr "Выведите окно Wuthering Waves на передний план и запустите задачу ещё раз."
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，未完成：{failures}"
+msgstr "Пройдено уровней сложности: {cleared}. Не пройдены: {failures}"
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，所有已解锁关卡已检查。"
+msgstr "Пройдено уровней сложности: {cleared}. Проверены все открытые этапы."
+
+msgid "扫描关卡列表达到上限。"
+msgstr "Достигнут предел просмотров списка этапов."
+
+msgid "Game lost foreground focus during a drag"
+msgstr "Во время перетаскивания окно игры потеряло фокус."
+
+msgid "棋盘消失，未确认通关。"
+msgstr "Игровое поле исчезло. Прохождение этапа не подтверждено."
+
+msgid "Game lost foreground focus; no further moves were sent."
+msgstr "Окно игры потеряло фокус. Дальнейшие ходы не выполнялись."
+
+msgid "剩余方块无合法落点。"
+msgstr "Для оставшихся блоков нет допустимых позиций."
+
+msgid "连续三次未能匹配落点预览。"
+msgstr "Три раза подряд не удалось сопоставить позицию с предпросмотром."
+
+msgid "Board unchanged after 4 consecutive moves; placement appears to have no effect."
+msgstr "После четырёх ходов подряд поле не изменилось. Блоки, вероятно, не размещаются."
+
+msgid "达到落块次数上限，未确认通关。"
+msgstr "Достигнут предел размещений блоков. Прохождение этапа не подтверждено."
+
+msgid "任务已停止"
+msgstr "Задача остановлена"
+
+#: config.py:167
+msgid "OK-WW interface language"
+msgstr "Язык интерфейса OK-WW"
+
+#: config.py:167
+msgid "Follow ok-script"
+msgstr "Как в ok-script"
+
+#: config.py:167
+msgid "Restart OK-WW to apply. This setting only changes the interface language."
+msgstr "Перезапустите OK-WW, чтобы применить настройку. Она меняет только язык интерфейса."
+
+#: config.py:167
+msgid "Русский"
+msgstr "Русский"

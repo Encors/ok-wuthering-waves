@@ -2224,3 +2224,269 @@ msgstr "No se pudo verificar el botón para volver a desafiar. Tarea detenida."
 
 msgid "Rechallenge did not finish loading. Stopped."
 msgstr "La carga del nuevo desafío tardó demasiado. Tarea detenida."
+
+msgid "云游戏(需要Win11并安装Chrome或Edge)"
+msgstr "Juego en la nube (requiere Windows 11 y Chrome o Edge)"
+
+msgid ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>本软件是免费开源的。</strong> 如果你被收费，请立即退款。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>本软件仅供个人使用，用于学习Python编程、计算机视觉、UI自动化等。</strong> 请勿将其用于任何营利性或商业用途。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>使用本软件可能会导致账号被封。</strong> 请在了解风险后再使用。\n"
+"    </p>\n"
+msgstr ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>Este programa es gratuito y de código abierto.</strong> Si has pagado por él, solicita un reembolso de inmediato.\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>Es para uso personal y para aprender Python, visión artificial y automatización de interfaces.</strong> No lo utilices con fines lucrativos ni comerciales.\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>Su uso puede provocar el bloqueo de tu cuenta.</strong> Ten en cuenta este riesgo antes de usarlo.\n"
+"    </p>\n"
+
+msgid "新账号"
+msgstr "Cuenta nueva"
+
+msgid "无"
+msgstr "Ninguna"
+
+msgid "未运行"
+msgstr "Sin ejecutar"
+
+msgid "启用 / 停用"
+msgstr "Activar / desactivar"
+
+msgid "去掉所有 *，例如 1231234 或 Ab12@outlook.com"
+msgstr "Quita todos los *. Ejemplos: 1231234 o Ab12@outlook.com"
+
+msgid "账号标识"
+msgstr "Identificador de cuenta"
+
+#, python-brace-format
+msgid "任务不可用：{task_class}，请重新选择"
+msgstr "La tarea {task_class} no está disponible. Selecciona otra."
+
+msgid "执行任务"
+msgstr "Tarea asignada"
+
+msgid "选择一次性任务；“无”仅测试切号。"
+msgstr "Elige una tarea de una sola ejecución. «Ninguna» solo prueba el cambio de cuenta."
+
+msgid "删除账号"
+msgstr "Eliminar cuenta"
+
+msgid "该账号尚无运行记录"
+msgstr "Esta cuenta aún no tiene historial de ejecución"
+
+msgid "时间未知"
+msgstr "Hora desconocida"
+
+msgid "失败"
+msgstr "Error"
+
+msgid "已停止"
+msgstr "Detenida"
+
+msgid "成功"
+msgstr "Éxito"
+
+msgid "未知"
+msgstr "Desconocido"
+
+#, python-brace-format
+msgid ""
+"上次运行：{label}\n"
+"结束时间：{stamp}\n"
+"{message}"
+msgstr ""
+"Última ejecución: {label}\n"
+"Hora de finalización: {stamp}\n"
+"{message}"
+
+msgid "任务不可用，请重新选择"
+msgstr "Tarea no disponible. Selecciona otra."
+
+msgid "多账号配置"
+msgstr "Configuración de varias cuentas"
+
+msgid "开始执行"
+msgstr "Iniciar ejecución"
+
+msgid "停止执行"
+msgstr "Detener ejecución"
+
+msgid "按卡片顺序执行。配置独立保存，任务失败时停止后续账号。"
+msgstr "Las cuentas se procesan en el orden de las tarjetas. La configuración se guarda por separado. Si una tarea falla, se detiene la ejecución."
+
+msgid "账号统一删除所有 * 后完整匹配，保留大小写。例如 Ab****12@outlook.com 填 Ab12@outlook.com；159****1234 填 1591234。"
+msgstr "Quita todos los * del identificador. El resto debe coincidir exactamente, incluidas las mayúsculas. Para Ab****12@outlook.com escribe Ab12@outlook.com y para 159****1234 escribe 1591234."
+
+msgid "运行状态 / 日志"
+msgstr "Estado / registro"
+
+msgid "新增账号"
+msgstr "Añadir cuenta"
+
+msgid "保存配置"
+msgstr "Guardar configuración"
+
+msgid "请先新增并启用至少一个账号。"
+msgstr "Primero añade y activa al menos una cuenta."
+
+#, python-brace-format
+msgid "wait main esc={esc}"
+msgstr "Esperando la pantalla principal (Esc: {esc})"
+
+#, python-brace-format
+msgid "in main esc={esc}"
+msgstr "En la pantalla principal (Esc: {esc})"
+
+#, python-brace-format
+msgid "无法打开{title}。"
+msgstr "No se pudo abrir «{title}»."
+
+#, python-brace-format
+msgid "无法确认{title}的领取状态。"
+msgstr "No se pudo confirmar si se recogió la recompensa de «{title}»."
+
+msgid "领取奖励后无法返回活动菜单。"
+msgstr "No se pudo volver al menú del evento tras recoger la recompensa."
+
+msgid "无法读取日程中的疲劳度预览。"
+msgstr "No se pudo leer la previsión de fatiga del horario."
+
+msgid "找不到可加入日程的课程。"
+msgstr "No se encontraron clases para añadir al horario."
+
+msgid "无法关闭学院手册。"
+msgstr "No se pudo cerrar el manual de la academia."
+
+#, python-brace-format
+msgid "无法进入活动旅程，奖励进度 {claim_log}"
+msgstr "No se pudo iniciar el viaje del evento. Progreso de recompensas: {claim_log}"
+
+msgid "请先打开「第二索拉：未名之梦」活动首页或当前旅程。"
+msgstr "Abre la página principal del evento «Segunda Solaris: Sueño sin nombre» o el viaje en curso."
+
+#, python-brace-format
+msgid "旅程已返回活动首页，奖励进度 {claim_log}"
+msgstr "Se ha vuelto a la página principal del evento. Progreso de recompensas: {claim_log}"
+
+#, python-brace-format
+msgid "活动界面重复出现：{signature}"
+msgstr "Se repite la pantalla del evento: {signature}"
+
+#, python-brace-format
+msgid "无法识别下一步：{signature}"
+msgstr "No se reconoce el siguiente paso: {signature}"
+
+msgid "超过学期操作次数上限。"
+msgstr "Se ha alcanzado el límite de acciones del semestre."
+
+msgid "请将鸣潮窗口保持在前台。"
+msgstr "Mantén la ventana de Wuthering Waves en primer plano."
+
+msgid "滑动后无法识别拉海洛方块关卡列表。"
+msgstr "No se reconoció la lista de etapas de Bloques de Rahai tras el desplazamiento."
+
+msgid "无法定位到拉海洛方块关卡列表起点。"
+msgstr "No se encontró el inicio de la lista de etapas de Bloques de Rahai."
+
+msgid "挑战结束后无法返回关卡列表。"
+msgstr "No se pudo volver a la lista de etapas tras el desafío."
+
+msgid "无法确认退出挑战界面。"
+msgstr "No se pudo confirmar la salida del desafío."
+
+msgid "退出挑战后无法返回关卡详情。"
+msgstr "No se pudo volver a los detalles de la etapa tras salir del desafío."
+
+#, python-brace-format
+msgid "无法打开关卡「{title.name}」。"
+msgstr "No se pudo abrir la etapa «{title.name}»."
+
+#, python-brace-format
+msgid "无法选择{difficulty}难度。"
+msgstr "No se pudo seleccionar la dificultad «{difficulty}»."
+
+msgid "无法识别关卡目标。"
+msgstr "No se reconoció el objetivo de la etapa."
+
+msgid "无法识别开始挑战按钮。"
+msgstr "No se reconoció el botón de inicio del desafío."
+
+msgid "开始挑战按钮未响应。"
+msgstr "El botón de inicio del desafío no respondió."
+
+msgid "无法识别棋盘。"
+msgstr "No se reconoció el tablero."
+
+msgid "领取奖励后无法识别关卡详情。"
+msgstr "No se reconocieron los detalles de la etapa tras recoger la recompensa."
+
+msgid "拉海洛方块需要 16:9 的 Windows PC 客户端。"
+msgstr "Bloques de Rahai requiere el cliente de Windows para PC en formato 16:9."
+
+msgid "请先打开简体中文的「拉海洛方块·逆转」活动关卡列表。"
+msgstr "Abre la lista de etapas del evento «Bloques de Rahai: Inversión» en chino simplificado."
+
+msgid "请将鸣潮窗口切到前台后再次启动任务。"
+msgstr "Pon la ventana de Wuthering Waves en primer plano y vuelve a iniciar la tarea."
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，未完成：{failures}"
+msgstr "Dificultades superadas: {cleared}. Pendientes: {failures}"
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，所有已解锁关卡已检查。"
+msgstr "Dificultades superadas: {cleared}. Se han revisado todas las etapas desbloqueadas."
+
+msgid "扫描关卡列表达到上限。"
+msgstr "Se ha alcanzado el límite de exploración de la lista de etapas."
+
+msgid "Game lost foreground focus during a drag"
+msgstr "La ventana del juego perdió el foco al arrastrar."
+
+msgid "棋盘消失，未确认通关。"
+msgstr "El tablero desapareció sin que se confirmara la victoria."
+
+msgid "Game lost foreground focus; no further moves were sent."
+msgstr "La ventana del juego perdió el foco. No se enviaron más movimientos."
+
+msgid "剩余方块无合法落点。"
+msgstr "No hay posiciones válidas para los bloques restantes."
+
+msgid "连续三次未能匹配落点预览。"
+msgstr "La posición no coincidió con la vista previa en tres intentos consecutivos."
+
+msgid "Board unchanged after 4 consecutive moves; placement appears to have no effect."
+msgstr "El tablero no cambió tras cuatro movimientos consecutivos. Parece que los bloques no se colocan."
+
+msgid "达到落块次数上限，未确认通关。"
+msgstr "Se ha alcanzado el límite de colocaciones sin confirmar la victoria."
+
+msgid "任务已停止"
+msgstr "Tarea detenida"
+
+#: config.py:167
+msgid "OK-WW interface language"
+msgstr "Idioma de la interfaz de OK-WW"
+
+#: config.py:167
+msgid "Follow ok-script"
+msgstr "Igual que en ok-script"
+
+#: config.py:167
+msgid "Restart OK-WW to apply. This setting only changes the interface language."
+msgstr "Reinicia OK-WW para aplicar el cambio. Solo cambia el idioma de la interfaz."
+
+#: config.py:167
+msgid "Русский"
+msgstr "Русский"

@@ -2372,3 +2372,269 @@ msgstr "未能確認「重新挑戰」按鈕，已停止。"
 
 msgid "Rechallenge did not finish loading. Stopped."
 msgstr "重新挑戰載入逾時，已停止。"
+
+msgid "云游戏(需要Win11并安装Chrome或Edge)"
+msgstr "雲遊戲(需要Win11並安裝Chrome或Edge)"
+
+msgid ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>本软件是免费开源的。</strong> 如果你被收费，请立即退款。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>本软件仅供个人使用，用于学习Python编程、计算机视觉、UI自动化等。</strong> 请勿将其用于任何营利性或商业用途。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>使用本软件可能会导致账号被封。</strong> 请在了解风险后再使用。\n"
+"    </p>\n"
+msgstr ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>本軟件是免費開源的。</strong> 如果你被收費，請立即退款。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>本軟件僅供個人使用，用於學習Python編程、計算機視覺、UI自動化等。</strong> 請勿將其用於任何營利性或商業用途。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>使用本軟件可能會導致賬號被封。</strong> 請在瞭解風險後再使用。\n"
+"    </p>\n"
+
+msgid "新账号"
+msgstr "新賬號"
+
+msgid "无"
+msgstr "無"
+
+msgid "未运行"
+msgstr "未運行"
+
+msgid "启用 / 停用"
+msgstr "啟用 / 停用"
+
+msgid "去掉所有 *，例如 1231234 或 Ab12@outlook.com"
+msgstr "去掉所有 *，例如 1231234 或 Ab12@outlook.com"
+
+msgid "账号标识"
+msgstr "賬號標識"
+
+#, python-brace-format
+msgid "任务不可用：{task_class}，请重新选择"
+msgstr "任務不可用：{task_class}，請重新選擇"
+
+msgid "执行任务"
+msgstr "執行任務"
+
+msgid "选择一次性任务；“无”仅测试切号。"
+msgstr "選擇一次性任務；“無”僅測試切號。"
+
+msgid "删除账号"
+msgstr "刪除賬號"
+
+msgid "该账号尚无运行记录"
+msgstr "該賬號尚無運行記錄"
+
+msgid "时间未知"
+msgstr "時間未知"
+
+msgid "失败"
+msgstr "失敗"
+
+msgid "已停止"
+msgstr "已停止"
+
+msgid "成功"
+msgstr "成功"
+
+msgid "未知"
+msgstr "未知"
+
+#, python-brace-format
+msgid ""
+"上次运行：{label}\n"
+"结束时间：{stamp}\n"
+"{message}"
+msgstr ""
+"上次運行：{label}\n"
+"結束時間：{stamp}\n"
+"{message}"
+
+msgid "任务不可用，请重新选择"
+msgstr "任務不可用，請重新選擇"
+
+msgid "多账号配置"
+msgstr "多賬號配置"
+
+msgid "开始执行"
+msgstr "開始執行"
+
+msgid "停止执行"
+msgstr "停止執行"
+
+msgid "按卡片顺序执行。配置独立保存，任务失败时停止后续账号。"
+msgstr "按卡片順序執行。配置獨立保存，任務失敗時停止後續賬號。"
+
+msgid "账号统一删除所有 * 后完整匹配，保留大小写。例如 Ab****12@outlook.com 填 Ab12@outlook.com；159****1234 填 1591234。"
+msgstr "賬號統一刪除所有 * 後完整匹配，保留大小寫。例如 Ab****12@outlook.com 填 Ab12@outlook.com；159****1234 填 1591234。"
+
+msgid "运行状态 / 日志"
+msgstr "運行狀態 / 日誌"
+
+msgid "新增账号"
+msgstr "新增賬號"
+
+msgid "保存配置"
+msgstr "保存配置"
+
+msgid "请先新增并启用至少一个账号。"
+msgstr "請先新增並啟用至少一個賬號。"
+
+#, python-brace-format
+msgid "wait main esc={esc}"
+msgstr "等待主界面（Esc：{esc}）"
+
+#, python-brace-format
+msgid "in main esc={esc}"
+msgstr "已進入主界面（Esc：{esc}）"
+
+#, python-brace-format
+msgid "无法打开{title}。"
+msgstr "無法打開{title}。"
+
+#, python-brace-format
+msgid "无法确认{title}的领取状态。"
+msgstr "無法確認{title}的領取狀態。"
+
+msgid "领取奖励后无法返回活动菜单。"
+msgstr "領取獎勵後無法返回活動菜單。"
+
+msgid "无法读取日程中的疲劳度预览。"
+msgstr "無法讀取日程中的疲勞度預覽。"
+
+msgid "找不到可加入日程的课程。"
+msgstr "找不到可加入日程的課程。"
+
+msgid "无法关闭学院手册。"
+msgstr "無法關閉學院手冊。"
+
+#, python-brace-format
+msgid "无法进入活动旅程，奖励进度 {claim_log}"
+msgstr "無法進入活動旅程，獎勵進度 {claim_log}"
+
+msgid "请先打开「第二索拉：未名之梦」活动首页或当前旅程。"
+msgstr "請先打開「第二索拉：未名之夢」活動首頁或當前旅程。"
+
+#, python-brace-format
+msgid "旅程已返回活动首页，奖励进度 {claim_log}"
+msgstr "旅程已返回活動首頁，獎勵進度 {claim_log}"
+
+#, python-brace-format
+msgid "活动界面重复出现：{signature}"
+msgstr "活動界面重複出現：{signature}"
+
+#, python-brace-format
+msgid "无法识别下一步：{signature}"
+msgstr "無法識別下一步：{signature}"
+
+msgid "超过学期操作次数上限。"
+msgstr "超過學期操作次數上限。"
+
+msgid "请将鸣潮窗口保持在前台。"
+msgstr "請將鳴潮窗口保持在前臺。"
+
+msgid "滑动后无法识别拉海洛方块关卡列表。"
+msgstr "滑動後無法識別拉海洛方塊關卡列表。"
+
+msgid "无法定位到拉海洛方块关卡列表起点。"
+msgstr "無法定位到拉海洛方塊關卡列表起點。"
+
+msgid "挑战结束后无法返回关卡列表。"
+msgstr "挑戰結束後無法返回關卡列表。"
+
+msgid "无法确认退出挑战界面。"
+msgstr "無法確認退出挑戰界面。"
+
+msgid "退出挑战后无法返回关卡详情。"
+msgstr "退出挑戰後無法返回關卡詳情。"
+
+#, python-brace-format
+msgid "无法打开关卡「{title.name}」。"
+msgstr "無法打開關卡「{title.name}」。"
+
+#, python-brace-format
+msgid "无法选择{difficulty}难度。"
+msgstr "無法選擇{difficulty}難度。"
+
+msgid "无法识别关卡目标。"
+msgstr "無法識別關卡目標。"
+
+msgid "无法识别开始挑战按钮。"
+msgstr "無法識別開始挑戰按鈕。"
+
+msgid "开始挑战按钮未响应。"
+msgstr "開始挑戰按鈕未響應。"
+
+msgid "无法识别棋盘。"
+msgstr "無法識別棋盤。"
+
+msgid "领取奖励后无法识别关卡详情。"
+msgstr "領取獎勵後無法識別關卡詳情。"
+
+msgid "拉海洛方块需要 16:9 的 Windows PC 客户端。"
+msgstr "拉海洛方塊需要 16:9 的 Windows PC 客戶端。"
+
+msgid "请先打开简体中文的「拉海洛方块·逆转」活动关卡列表。"
+msgstr "請先打開簡體中文的「拉海洛方塊·逆轉」活動關卡列表。"
+
+msgid "请将鸣潮窗口切到前台后再次启动任务。"
+msgstr "請將鳴潮窗口切到前臺後再次啟動任務。"
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，未完成：{failures}"
+msgstr "已通關 {cleared} 個難度，未完成：{failures}"
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，所有已解锁关卡已检查。"
+msgstr "已通關 {cleared} 個難度，所有已解鎖關卡已檢查。"
+
+msgid "扫描关卡列表达到上限。"
+msgstr "掃描關卡列表達到上限。"
+
+msgid "Game lost foreground focus during a drag"
+msgstr "拖動時遊戲窗口失去了焦點。"
+
+msgid "棋盘消失，未确认通关。"
+msgstr "棋盤消失，未確認通關。"
+
+msgid "Game lost foreground focus; no further moves were sent."
+msgstr "遊戲窗口失去了焦點，已停止後續操作。"
+
+msgid "剩余方块无合法落点。"
+msgstr "剩餘方塊無合法落點。"
+
+msgid "连续三次未能匹配落点预览。"
+msgstr "連續三次未能匹配落點預覽。"
+
+msgid "Board unchanged after 4 consecutive moves; placement appears to have no effect."
+msgstr "連續 4 次操作後棋盤未變化，放置似乎未生效。"
+
+msgid "达到落块次数上限，未确认通关。"
+msgstr "達到落塊次數上限，未確認通關。"
+
+msgid "任务已停止"
+msgstr "任務已停止"
+
+#: config.py:167
+msgid "OK-WW interface language"
+msgstr "OK-WW 介面語言"
+
+#: config.py:167
+msgid "Follow ok-script"
+msgstr "跟隨 ok-script"
+
+#: config.py:167
+msgid "Restart OK-WW to apply. This setting only changes the interface language."
+msgstr "重新啟動 OK-WW 後生效。此設定僅變更介面語言。"
+
+#: config.py:167
+msgid "Русский"
+msgstr "Русский"

@@ -2244,3 +2244,269 @@ msgstr "再挑戦ボタンを確認できなかったため停止しました。
 
 msgid "Rechallenge did not finish loading. Stopped."
 msgstr "再挑戦の読み込みが完了しなかったため停止しました。"
+
+msgid "云游戏(需要Win11并安装Chrome或Edge)"
+msgstr "クラウドゲーム（Windows 11 と Chrome または Edge が必要）"
+
+msgid ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>本软件是免费开源的。</strong> 如果你被收费，请立即退款。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>本软件仅供个人使用，用于学习Python编程、计算机视觉、UI自动化等。</strong> 请勿将其用于任何营利性或商业用途。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>使用本软件可能会导致账号被封。</strong> 请在了解风险后再使用。\n"
+"    </p>\n"
+msgstr ""
+"\n"
+"    <p style=\"color:red;\">\n"
+"    <strong>本ソフトは無料のオープンソースソフトウェアです。</strong> 料金を請求された場合はすぐに返金を求めてください。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>Python、コンピュータービジョン、UI自動化などの学習を目的とした個人利用に限ります。</strong> 営利目的や商用での利用は禁止です。\n"
+"    </p>\n"
+"    <p style=\"color:red;\">\n"
+"        <strong>利用によりアカウントが停止される可能性があります。</strong> リスクを理解した上でご利用ください。\n"
+"    </p>\n"
+
+msgid "新账号"
+msgstr "新しいアカウント"
+
+msgid "无"
+msgstr "なし"
+
+msgid "未运行"
+msgstr "未実行"
+
+msgid "启用 / 停用"
+msgstr "有効 / 無効"
+
+msgid "去掉所有 *，例如 1231234 或 Ab12@outlook.com"
+msgstr "* をすべて除いた値（例：1231234 または Ab12@outlook.com）"
+
+msgid "账号标识"
+msgstr "アカウント識別子"
+
+#, python-brace-format
+msgid "任务不可用：{task_class}，请重新选择"
+msgstr "タスク「{task_class}」は利用できません。選び直してください。"
+
+msgid "执行任务"
+msgstr "実行するタスク"
+
+msgid "选择一次性任务；“无”仅测试切号。"
+msgstr "単発タスクを選択してください。「なし」ではアカウント切り替えのみテストします。"
+
+msgid "删除账号"
+msgstr "アカウントを削除"
+
+msgid "该账号尚无运行记录"
+msgstr "このアカウントの実行履歴はありません"
+
+msgid "时间未知"
+msgstr "時刻不明"
+
+msgid "失败"
+msgstr "失敗"
+
+msgid "已停止"
+msgstr "停止済み"
+
+msgid "成功"
+msgstr "成功"
+
+msgid "未知"
+msgstr "不明"
+
+#, python-brace-format
+msgid ""
+"上次运行：{label}\n"
+"结束时间：{stamp}\n"
+"{message}"
+msgstr ""
+"前回の実行：{label}\n"
+"終了時刻：{stamp}\n"
+"{message}"
+
+msgid "任务不可用，请重新选择"
+msgstr "タスクは利用できません。選び直してください。"
+
+msgid "多账号配置"
+msgstr "複数アカウントの設定"
+
+msgid "开始执行"
+msgstr "実行開始"
+
+msgid "停止执行"
+msgstr "実行停止"
+
+msgid "按卡片顺序执行。配置独立保存，任务失败时停止后续账号。"
+msgstr "カードの順に実行します。設定は個別に保存され、タスクが失敗すると以降のアカウントの実行を中止します。"
+
+msgid "账号统一删除所有 * 后完整匹配，保留大小写。例如 Ab****12@outlook.com 填 Ab12@outlook.com；159****1234 填 1591234。"
+msgstr "* をすべて除き、大文字と小文字を区別して完全に一致するように入力してください。例：Ab****12@outlook.com は Ab12@outlook.com、159****1234 は 1591234。"
+
+msgid "运行状态 / 日志"
+msgstr "実行状況 / ログ"
+
+msgid "新增账号"
+msgstr "アカウントを追加"
+
+msgid "保存配置"
+msgstr "設定を保存"
+
+msgid "请先新增并启用至少一个账号。"
+msgstr "先にアカウントを1つ以上追加して有効にしてください。"
+
+#, python-brace-format
+msgid "wait main esc={esc}"
+msgstr "メイン画面を待機中（Esc：{esc}）"
+
+#, python-brace-format
+msgid "in main esc={esc}"
+msgstr "メイン画面を表示中（Esc：{esc}）"
+
+#, python-brace-format
+msgid "无法打开{title}。"
+msgstr "「{title}」を開けませんでした。"
+
+#, python-brace-format
+msgid "无法确认{title}的领取状态。"
+msgstr "「{title}」の受取状況を確認できませんでした。"
+
+msgid "领取奖励后无法返回活动菜单。"
+msgstr "報酬受取後にイベントメニューに戻れませんでした。"
+
+msgid "无法读取日程中的疲劳度预览。"
+msgstr "予定表の疲労度予測を読み取れませんでした。"
+
+msgid "找不到可加入日程的课程。"
+msgstr "予定表に追加できる授業が見つかりません。"
+
+msgid "无法关闭学院手册。"
+msgstr "学院の手引きを閉じられませんでした。"
+
+#, python-brace-format
+msgid "无法进入活动旅程，奖励进度 {claim_log}"
+msgstr "イベントの旅を開始できませんでした。報酬受取状況：{claim_log}"
+
+msgid "请先打开「第二索拉：未名之梦」活动首页或当前旅程。"
+msgstr "イベント「第二ソラリス：名もなき夢」のトップ画面か進行中の旅を開いてください。"
+
+#, python-brace-format
+msgid "旅程已返回活动首页，奖励进度 {claim_log}"
+msgstr "旅からイベントのトップ画面に戻りました。報酬受取状況：{claim_log}"
+
+#, python-brace-format
+msgid "活动界面重复出现：{signature}"
+msgstr "同じイベント画面が繰り返し表示されます：{signature}"
+
+#, python-brace-format
+msgid "无法识别下一步：{signature}"
+msgstr "次の操作を判別できません：{signature}"
+
+msgid "超过学期操作次数上限。"
+msgstr "学期中の操作回数が上限に達しました。"
+
+msgid "请将鸣潮窗口保持在前台。"
+msgstr "鳴潮のウィンドウを前面に表示してください。"
+
+msgid "滑动后无法识别拉海洛方块关卡列表。"
+msgstr "スクロール後にラハイロブロックのステージ一覧を認識できませんでした。"
+
+msgid "无法定位到拉海洛方块关卡列表起点。"
+msgstr "ラハイロブロックのステージ一覧の先頭が見つかりません。"
+
+msgid "挑战结束后无法返回关卡列表。"
+msgstr "挑戦終了後にステージ一覧に戻れませんでした。"
+
+msgid "无法确认退出挑战界面。"
+msgstr "挑戦画面から退出したか確認できませんでした。"
+
+msgid "退出挑战后无法返回关卡详情。"
+msgstr "挑戦を退出した後にステージ詳細に戻れませんでした。"
+
+#, python-brace-format
+msgid "无法打开关卡「{title.name}」。"
+msgstr "ステージ「{title.name}」を開けませんでした。"
+
+#, python-brace-format
+msgid "无法选择{difficulty}难度。"
+msgstr "難易度「{difficulty}」を選択できませんでした。"
+
+msgid "无法识别关卡目标。"
+msgstr "ステージ目標を認識できませんでした。"
+
+msgid "无法识别开始挑战按钮。"
+msgstr "挑戦開始ボタンを認識できませんでした。"
+
+msgid "开始挑战按钮未响应。"
+msgstr "挑戦開始ボタンが反応しません。"
+
+msgid "无法识别棋盘。"
+msgstr "盤面を認識できませんでした。"
+
+msgid "领取奖励后无法识别关卡详情。"
+msgstr "報酬受取後にステージ詳細を認識できませんでした。"
+
+msgid "拉海洛方块需要 16:9 的 Windows PC 客户端。"
+msgstr "ラハイロブロックには画面比率16:9のWindows PC版が必要です。"
+
+msgid "请先打开简体中文的「拉海洛方块·逆转」活动关卡列表。"
+msgstr "簡体字中国語でイベント「ラハイロブロック・逆転」のステージ一覧を開いてください。"
+
+msgid "请将鸣潮窗口切到前台后再次启动任务。"
+msgstr "鳴潮のウィンドウを前面に表示してからタスクを再実行してください。"
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，未完成：{failures}"
+msgstr "クリアした難易度：{cleared}件。未クリア：{failures}"
+
+#, python-brace-format
+msgid "已通关 {cleared} 个难度，所有已解锁关卡已检查。"
+msgstr "クリアした難易度：{cleared}件。解放済みの全ステージを確認しました。"
+
+msgid "扫描关卡列表达到上限。"
+msgstr "ステージ一覧の検索回数が上限に達しました。"
+
+msgid "Game lost foreground focus during a drag"
+msgstr "ドラッグ中にゲームが非アクティブになりました。"
+
+msgid "棋盘消失，未确认通关。"
+msgstr "盤面が消えたため、クリアを確認できませんでした。"
+
+msgid "Game lost foreground focus; no further moves were sent."
+msgstr "ゲームが非アクティブになったため、以降の操作を中止しました。"
+
+msgid "剩余方块无合法落点。"
+msgstr "残りのブロックを置ける場所がありません。"
+
+msgid "连续三次未能匹配落点预览。"
+msgstr "配置位置のプレビューが3回連続で一致しませんでした。"
+
+msgid "Board unchanged after 4 consecutive moves; placement appears to have no effect."
+msgstr "4回連続で盤面が変化しません。ブロックを配置できていないようです。"
+
+msgid "达到落块次数上限，未确认通关。"
+msgstr "ブロック配置回数が上限に達し、クリアを確認できませんでした。"
+
+msgid "任务已停止"
+msgstr "タスクが停止しました"
+
+#: config.py:167
+msgid "OK-WW interface language"
+msgstr "OK-WW の表示言語"
+
+#: config.py:167
+msgid "Follow ok-script"
+msgstr "ok-script と同じ"
+
+#: config.py:167
+msgid "Restart OK-WW to apply. This setting only changes the interface language."
+msgstr "反映するには OK-WW を再起動してください。表示言語のみが変わります。"
+
+#: config.py:167
+msgid "Русский"
+msgstr "Русский"
