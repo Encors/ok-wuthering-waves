@@ -1,0 +1,36 @@
+name: Russian interface
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  localization:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: '1'
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.10'
+          cache: pip
+      - run: python -m pip install -r requirements.txt polib==1.2.0 PyYAML==6.0.3
+      - run: python -m pip check
+      - run: python scripts/ru_i18n.py check --report ru-review.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ru-review
+          path: ru-review.json
+      - name: Compile with isolated Qt tools
+        run: |
+          python -m pip install --no-deps --target "$env:RUNNER_TEMP/qt-tools" PySide6-Essentials==6.11.1
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $env:PATH = "$env:RUNNER_TEMP/qt-tools/PySide6;$env:PATH"
+          python scripts/ru_i18n.py build
+      - run: python run_test.py tests.TestRussianCatalogs tests.TestLocalization tests.TestAppTranslations
