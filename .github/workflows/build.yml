@@ -22,6 +22,7 @@ env:
 
 jobs:
   validate:
+    if: github.repository == 'ok-oldking/ok-wuthering-waves'
     name: 1 · Validate
     runs-on: windows-latest
 

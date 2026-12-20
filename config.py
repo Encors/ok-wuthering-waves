@@ -1,6 +1,16 @@
 import os
 import re
+import sys
 from pathlib import Path
+
+# PyAppify discovers parent checkouts and cleans package leftovers during import.
+if any((parent / 'pyappify-package.json').is_file() for parent in Path(sys.executable).parents[1:3]):
+    raise SystemExit('Для OK-WW RU требуется отдельная установка Python вне пакета PyAppify.')
+for name in tuple(os.environ):
+    if name.startswith('PYAPPIFY_'):
+        del os.environ[name]
+os.environ['PYAPPIFY_REPO_PATH'] = str(Path(__file__).resolve().parent)
+os.environ["OK_DISABLE_PYAPPIFY"] = "1"
 
 from ok import Box, ConfigOption, Icon, og
 from ok.util.GlobalConfig import create_basic_options
@@ -290,12 +300,12 @@ config = {
     },
     'links': {
         'default': {
-            'github': 'https://github.com/ok-oldking/ok-wuthering-waves',
+            'github': 'https://github.com/Encors/ok-wuthering-waves',
             'discord': 'https://discord.gg/vVyCatEBgA',
             'faq': 'https://ok-script.com/ok-ww/'
         },
         'zh_CN': {
-            'github': 'https://github.com/ok-oldking/ok-wuthering-waves',
+            'github': 'https://github.com/Encors/ok-wuthering-waves',
             'discord': 'https://discord.gg/vVyCatEBgA',
             'faq': 'https://ok-script.com/ok-ww',
         },
@@ -312,7 +322,8 @@ config = {
     </p>
 """,
     'screenshots_folder': "screenshots",
-    'gui_title': 'OK-WW',  # Optional
+    'gui_title': 'OK-WW RU',
+    'app_id': 'ok-ww-ru',
     'game_name': 'Wuthering Waves',
     # 'coco_feature_folder': get_path(__file__, 'assets/coco_feature'),  # required if using feature detection
     'log_file': 'logs/ok-ww.log',  # Optional, auto rotating every day
@@ -347,10 +358,5 @@ config = {
         ["src.task.FastTravelTask", "FastTravelTask"],
         ["src.task.MouseResetTask", "MouseResetTask"],
     ], 'scene': ["src.scene.WWScene", "WWScene"],
-    'update_pyappify': {
-        'to_version': '1.2.3',
-        'zip_url': 'https://github.com/ok-oldking/ok-wuthering-waves/releases/download/v3.5.30/ok-ww-win32.zip',
-        'sha256': '447207edbfb6944beb994347048e155df99775eb18c87dcae54dda125071c94a',
-    }
 
 }

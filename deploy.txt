@@ -2,7 +2,6 @@ src
 ok
 config.py
 main.py
-ok-ww.exe
 readme
 README.md
 assets
@@ -11,7 +10,6 @@ requirements.txt
 main_debug.py
 i18n
 pyappify
-pyappify.yml
 CHANGELOG.md
 CHANGELOG.zh-CN.md
 CHANGELOG.zh-TW.md

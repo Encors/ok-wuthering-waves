@@ -35,7 +35,9 @@ class Globals:
         if warning:
             for label in window.about_tab.findChildren(QLabel):
                 if label.text() == warning:
-                    label.setText(og.app.tr(warning))
+                    label.setText(og.app.tr(warning) + '<p>OK-WW RU — бесплатная неофициальная русская версия. '
+                                  'Обновление вручную через GitHub. Скачайте исходники или архив из Releases '
+                                  'русского форка и распакуйте в новую папку.</p>')
                     break
 
     @property

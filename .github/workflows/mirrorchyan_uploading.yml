@@ -13,6 +13,7 @@ permissions:
 jobs:
 
   mirrorchyan:
+    if: github.repository == 'ok-oldking/ok-wuthering-waves'
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false

@@ -29,6 +29,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.repository == 'ok-oldking/ok-wuthering-waves'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
